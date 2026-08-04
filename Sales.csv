@@ -1,0 +1,1016 @@
+Order_ID,Customer_ID,Age,Gender,State,Category,Product,Quantity,Price,Discount (%),Payment_Mode,Rating,Order_Date,Revenue
+10001,1051,51.0,Male,Delhi,Furniture,Laptop,7,46851,10,Debit Card,1.6,2024-01-01,295161.3
+10002,1092,64.0,Female,Delhi,Groceries,Laptop,4,20690,35,UPI,,2024-01-02,53794.0
+10003,1014,25.0,Female,Uttar Pradesh,Sports,Mobile,7,31051,9,Credit Card,2.8,2024-01-03,197794.87
+10004,1071,57.0,Male,Gujarat,Electronics,Laptop,7,15427,20,UPI,2.8,2024-01-04,86391.2
+10005,1060,61.0,Female,Uttar Pradesh,Groceries,Chair,3,12855,19,Credit Card,4.8,2024-01-05,31237.65
+10006,1020,36.0,Male,Uttar Pradesh,Electronics,Laptop,7,7335,7,Credit Card,4.7,2024-01-06,47750.85
+10007,1082,59.0,Male,Tamil Nadu,Clothing,Chair,3,17297,35,Debit Card,,2024-01-07,33729.15
+10008,1086,58.0,Male,Karnataka,Groceries,Cricket Bat,7,21573,28,Debit Card,1.8,2024-01-08,108727.92
+10009,1074,54.0,Male,Karnataka,Electronics,Chair,4,2131,11,Credit Card,4.4,2024-01-09,7586.36
+10010,1074,23.0,Female,Maharashtra,Furniture,Shoes,3,41382,13,Credit Card,4.6,2024-01-10,108007.02
+10011,1087,43.0,Male,Uttar Pradesh,Furniture,Cricket Bat,1,41963,20,Credit Card,3.2,2024-01-11,33570.4
+10012,1099,51.0,Female,Gujarat,Clothing,Cricket Bat,3,14387,21,Debit Card,3.5,2024-01-12,34097.19
+10013,1023,62.0,Female,Tamil Nadu,Groceries,Chair,3,38779,20,Debit Card,2.0,2024-01-13,93069.6
+10014,1002,23.0,Female,Tamil Nadu,Groceries,T-Shirt,4,44563,29,Cash,4.2,2024-01-14,126558.92
+10015,1021,54.0,Female,Karnataka,Groceries,Rice,4,32330,38,Credit Card,3.5,2024-01-15,80178.4
+10016,1052,50.0,Male,Uttar Pradesh,Clothing,Laptop,3,19137,19,Cash,3.0,2024-01-16,46502.91
+10017,1001,39.0,Female,Maharashtra,Groceries,Mobile,2,27152,23,Credit Card,1.2,2024-01-17,41814.08
+10018,1087,38.0,Male,Uttar Pradesh,Furniture,Rice,4,3440,22,Debit Card,4.7,2024-01-18,10732.8
+10019,1029,23.0,Female,Delhi,Electronics,Laptop,5,40744,6,Cash,3.5,2024-01-19,191496.8
+10020,1037,23.0,Female,Uttar Pradesh,Furniture,Laptop,5,48764,8,Cash,1.8,2024-01-20,224314.4
+10021,1001,21.0,Male,Delhi,Furniture,Cricket Bat,1,45303,0,UPI,3.4,2024-01-21,45303.0
+10022,1063,47.0,Male,Delhi,Electronics,Laptop,7,1241,25,Credit Card,3.7,2024-01-22,6515.25
+10023,1059,28.0,Male,Maharashtra,Furniture,Mobile,3,25525,37,Debit Card,3.1,2024-01-23,48242.25
+10024,1020,47.0,Female,Gujarat,Clothing,Laptop,2,19381,37,UPI,3.9,2024-01-24,24420.06
+10025,1032,48.0,Female,Karnataka,Electronics,Chair,1,42149,21,UPI,3.3,2024-01-25,33297.71
+10026,1075,41.0,Male,Uttar Pradesh,Furniture,Rice,3,20525,9,Credit Card,4.8,2024-01-26,56033.25
+10027,1057,26.0,Male,Delhi,Sports,Chair,4,34906,5,UPI,1.2,2024-01-27,132642.8
+10028,1021,20.0,Male,Uttar Pradesh,Furniture,Mobile,5,32213,16,Credit Card,1.4,2024-01-28,135294.6
+10029,1088,48.0,Male,Gujarat,Clothing,Laptop,6,4370,37,UPI,1.7,2024-01-29,16518.6
+10030,1048,57.0,Female,Karnataka,Groceries,Shoes,2,42914,23,Credit Card,3.8,2024-01-30,66087.56
+10031,1090,54.0,Male,Gujarat,Furniture,Mobile,6,4783,9,Debit Card,3.6,2024-01-31,26115.18
+10032,1058,53.0,Male,Karnataka,Groceries,Cricket Bat,5,49746,7,Credit Card,4.6,2024-02-01,231318.9
+10033,1041,41.0,Male,Tamil Nadu,Sports,Chair,7,39984,20,Credit Card,3.9,2024-02-02,223910.4
+10034,1091,48.0,Male,Karnataka,Furniture,Chair,7,29909,5,Cash,3.0,2024-02-03,198894.85
+10035,1059,23.0,Female,Maharashtra,Electronics,T-Shirt,6,34652,20,Debit Card,5.0,2024-02-04,166329.6
+10036,1079,19.0,Male,Gujarat,Groceries,Laptop,4,3886,38,Debit Card,2.1,2024-02-05,9637.28
+10037,1014,37.0,Female,Delhi,Sports,Cricket Bat,3,21750,23,Debit Card,4.3,2024-02-06,50242.5
+10038,1061,45.0,Male,Tamil Nadu,Electronics,Shoes,4,28806,32,UPI,2.7,2024-02-07,78352.32
+10039,1061,28.0,Male,Maharashtra,Electronics,Chair,6,9290,17,Cash,3.6,2024-02-08,46264.2
+10040,1046,21.0,Female,Uttar Pradesh,Electronics,Chair,4,38296,27,Debit Card,3.9,2024-02-09,111824.32
+10041,1061,32.0,Male,Gujarat,Electronics,Cricket Bat,5,39549,31,UPI,3.5,2024-02-10,136444.05
+10042,1050,23.0,Female,Delhi,Furniture,Mobile,2,39761,11,UPI,1.6,2024-02-11,70774.58
+10043,1054,47.0,Female,Karnataka,Furniture,Mobile,4,29809,26,UPI,2.8,2024-02-12,88234.64
+10044,1063,55.0,Male,Delhi,Furniture,Laptop,5,45529,9,Cash,3.2,2024-02-13,207156.95
+10045,1002,19.0,Female,Uttar Pradesh,Sports,T-Shirt,2,14992,31,UPI,4.4,2024-02-14,20688.96
+10046,1050,32.0,Female,Tamil Nadu,Sports,Chair,7,9743,25,Cash,2.8,2024-02-15,51150.75
+10047,1006,28.0,Female,Tamil Nadu,Sports,T-Shirt,3,100430,24,Credit Card,4.7,2024-02-16,22898.04
+10048,1020,25.0,Female,Gujarat,Clothing,Mobile,6,43340,10,UPI,2.8,2024-02-17,234036.0
+10049,1072,43.0,Female,Tamil Nadu,Sports,Mobile,7,45860,22,Debit Card,3.2,2024-02-18,250395.6
+10050,1038,62.0,Female,Gujarat,Furniture,Rice,3,21142,33,UPI,4.2,2024-02-19,42495.42
+10051,1017,61.0,Female,Gujarat,Furniture,Shoes,7,43994,39,Credit Card,3.3,2024-02-20,187854.38
+10052,1003,22.0,Female,Gujarat,Clothing,Laptop,1,6969,22,Credit Card,4.8,2024-02-21,5435.82
+10053,1088,23.0,Male,Karnataka,Clothing,Rice,7,40537,28,UPI,3.6,2024-02-22,204306.48
+10054,1059,43.0,Male,Maharashtra,Sports,Shoes,5,44406,30,Credit Card,3.1,2024-02-23,155421.0
+10055,1013,21.0,Female,Gujarat,Groceries,Rice,2,42933,6,Cash,1.1,2024-02-24,80714.04
+10056,1008,36.0,Male,Gujarat,Clothing,Rice,7,21018,39,Cash,2.7,2024-02-25,89746.86
+10057,1089,37.0,Female,Maharashtra,Electronics,Laptop,4,28479,32,UPI,2.2,2024-02-26,77462.88
+10058,1052,50.0,Female,Delhi,Furniture,Laptop,3,43039,20,Cash,4.0,2024-02-27,103293.6
+10059,1001,37.0,Male,Gujarat,Electronics,Cricket Bat,7,25374,1,Cash,1.8,2024-02-28,175841.82
+10060,1083,29.0,Female,Karnataka,Furniture,T-Shirt,2,17796,17,Debit Card,1.8,2024-02-29,29541.36
+10061,1091,64.0,Female,Tamil Nadu,Furniture,T-Shirt,5,3062,32,UPI,1.8,2024-03-01,10410.8
+10062,1059,18.0,Female,Tamil Nadu,Clothing,Cricket Bat,1,13951,36,Credit Card,1.5,2024-03-02,8928.64
+10063,1070,,Female,Uttar Pradesh,Clothing,Cricket Bat,3,45847,33,UPI,2.2,2024-03-03,92152.47
+10064,1043,31.0,Male,Uttar Pradesh,Electronics,Mobile,6,5396,19,Cash,4.5,2024-03-04,26224.56
+10065,1007,55.0,Female,Tamil Nadu,Furniture,Shoes,2,14845,34,Debit Card,4.1,2024-03-05,19595.4
+10066,1046,54.0,Female,Tamil Nadu,Electronics,Rice,6,5830,17,UPI,3.9,2024-03-06,29033.4
+10067,1034,28.0,Female,Karnataka,Groceries,Cricket Bat,2,14021,23,UPI,4.2,2024-03-07,21592.34
+10068,1077,53.0,Male,Maharashtra,Electronics,Chair,2,32994,7,Cash,2.1,2024-03-08,61368.84
+10069,1080,30.0,Female,Uttar Pradesh,Sports,T-Shirt,5,5702,29,Cash,4.5,2024-03-09,20242.1
+10070,1035,60.0,Male,Maharashtra,Electronics,Cricket Bat,5,17675,9,UPI,1.5,2024-03-10,80421.25
+10071,1049,20.0,Male,Karnataka,Sports,Chair,5,19123,22,Cash,2.3,2024-03-11,74579.7
+10072,1003,50.0,Female,Tamil Nadu,Sports,Chair,7,45449,10,Cash,,2024-03-12,286328.7
+10073,1001,23.0,Female,Gujarat,Sports,Chair,4,16097,1,Cash,1.4,2024-03-13,63744.12
+10074,1005,27.0,Male,Maharashtra,Groceries,Mobile,2,17850,25,Cash,3.9,2024-03-14,26775.0
+10075,1053,22.0,Female,Tamil Nadu,Electronics,Mobile,3,42079,35,Cash,2.5,2024-03-15,82054.05
+10076,1003,40.0,Male,Tamil Nadu,Electronics,Chair,6,22937,32,Debit Card,4.1,2024-03-16,93582.96
+10077,1053,27.0,Male,Delhi,Groceries,Shoes,5,15097,12,Cash,3.0,2024-03-17,66426.8
+10078,1092,61.0,Female,Maharashtra,Furniture,Mobile,7,39539,39,Credit Card,1.7,2024-03-18,168831.53
+10079,1062,19.0,Female,Gujarat,Clothing,Rice,5,23167,24,UPI,3.9,2024-03-19,88034.6
+10080,1017,30.0,Male,Maharashtra,Electronics,Chair,6,45139,3,,2.0,2024-03-20,262708.98
+10081,1089,,Male,Tamil Nadu,Clothing,Rice,6,21023,18,Debit Card,3.0,2024-03-21,103433.16
+10082,1043,19.0,Male,Gujarat,Groceries,Rice,2,8976,17,Cash,1.3,2024-03-22,14900.16
+10083,1033,37.0,Male,Karnataka,Furniture,Chair,5,2987,36,UPI,3.5,2024-03-23,9558.4
+10084,1073,18.0,Female,Delhi,Furniture,T-Shirt,6,42522,29,Credit Card,3.7,2024-03-24,181143.72
+10085,1061,54.0,Female,Tamil Nadu,Furniture,Shoes,4,36954,18,Cash,2.5,2024-03-25,121209.12
+10086,1099,26.0,Female,Uttar Pradesh,Groceries,Chair,4,37048,22,UPI,4.8,2024-03-26,115589.76
+10087,1013,34.0,Female,Uttar Pradesh,Sports,Chair,5,2941,15,Cash,4.5,2024-03-27,12499.25
+10088,1094,26.0,Female,Delhi,Sports,Mobile,7,28856,0,Cash,3.8,2024-03-28,201992.0
+10089,1047,28.0,Male,Karnataka,Clothing,Chair,6,6140,11,Cash,3.9,2024-03-29,32787.6
+10090,1014,32.0,Female,Tamil Nadu,Sports,T-Shirt,2,10404,23,Cash,2.0,2024-03-30,16022.16
+10091,1071,41.0,Female,Maharashtra,Sports,Mobile,2,30441,33,Cash,3.6,2024-03-31,40790.94
+10092,1077,55.0,Female,Delhi,Furniture,Laptop,7,4858,7,Cash,1.8,2024-04-01,31625.58
+10093,1086,52.0,Female,Karnataka,Furniture,Laptop,2,17110,17,Cash,1.6,2024-04-02,28402.6
+10094,1061,47.0,Female,Maharashtra,Clothing,Rice,1,31758,4,Credit Card,5.0,2024-04-03,30487.68
+10095,1039,48.0,Male,Uttar Pradesh,Electronics,Shoes,5,49102,25,Debit Card,3.5,2024-04-04,184132.5
+10096,1084,22.0,Male,Uttar Pradesh,Clothing,Rice,2,37882,29,Credit Card,2.7,2024-04-05,53792.44
+10097,1079,61.0,Male,Maharashtra,Clothing,T-Shirt,4,1475,12,Cash,2.2,2024-04-06,5192.0
+10098,1081,31.0,Female,Delhi,Groceries,Cricket Bat,6,34049,18,Cash,3.4,2024-04-07,167521.08
+10099,1052,28.0,Male,Uttar Pradesh,Groceries,Shoes,3,22192,28,Credit Card,1.2,2024-04-08,47934.72
+10100,1023,26.0,Male,Tamil Nadu,Clothing,Laptop,7,590,2,Credit Card,1.4,2024-04-09,4047.4
+10101,1025,51.0,Female,Gujarat,Clothing,Rice,3,3829,25,Debit Card,1.1,2024-04-10,8615.25
+10102,1088,29.0,Female,Maharashtra,Clothing,Laptop,2,6074,39,Credit Card,3.0,2024-04-11,7410.28
+10103,1059,52.0,Female,Maharashtra,Sports,T-Shirt,3,19780,11,Debit Card,3.4,2024-04-12,52812.6
+10104,1040,52.0,Male,Uttar Pradesh,Groceries,T-Shirt,3,18424,1,Cash,1.2,2024-04-13,54719.28
+10105,1028,18.0,Male,Delhi,Clothing,Cricket Bat,1,31434,10,UPI,3.9,2024-04-14,28290.6
+10106,1014,57.0,Female,Tamil Nadu,Furniture,Cricket Bat,4,21498,27,UPI,1.9,2024-04-15,62774.16
+10107,1044,39.0,Female,Delhi,Furniture,Mobile,7,34750,17,UPI,3.7,2024-04-16,201897.5
+10108,1064,46.0,Male,Karnataka,Sports,Shoes,4,21392,12,UPI,4.9,2024-04-17,75299.84
+10109,1088,25.0,Male,Karnataka,Sports,T-Shirt,1,35855,36,Cash,3.8,2024-04-18,22947.2
+10110,1070,28.0,Female,Gujarat,Electronics,Rice,1,38453,21,UPI,4.5,2024-04-19,30377.87
+10111,1008,58.0,Female,Uttar Pradesh,Electronics,Laptop,3,3259,11,Credit Card,4.8,2024-04-20,8701.53
+10112,1087,54.0,Male,Uttar Pradesh,Electronics,Chair,5,32726,1,Credit Card,2.9,2024-04-21,161993.7
+10113,1000,31.0,Female,Uttar Pradesh,Sports,Cricket Bat,6,29451,36,UPI,3.8,2024-04-22,113091.84
+10114,1007,47.0,Male,Gujarat,Sports,Chair,6,37398,6,Credit Card,4.4,2024-04-23,210924.72
+10115,1087,52.0,Male,Karnataka,Sports,Rice,3,17165,25,Debit Card,2.4,2024-04-24,38621.25
+10116,1062,38.0,Male,Delhi,Furniture,Cricket Bat,6,21738,25,Cash,2.0,2024-04-25,97821.0
+10117,1010,54.0,Male,Gujarat,Sports,Chair,1,1173,23,UPI,4.8,2024-04-26,903.21
+10118,1080,22.0,Female,Gujarat,Furniture,Shoes,4,46611,11,UPI,3.9,2024-04-27,165935.16
+10119,1007,36.0,Female,Delhi,Electronics,Rice,6,18871,15,Cash,1.9,2024-04-28,96242.1
+10120,1034,31.0,Male,Uttar Pradesh,Electronics,Laptop,7,35561,22,Credit Card,2.8,2024-04-29,194163.06
+10121,1034,43.0,Male,Tamil Nadu,Electronics,Shoes,3,42430,39,Cash,4.2,2024-04-30,77646.9
+10122,1032,,Male,Delhi,Clothing,Rice,5,29420,8,Cash,3.2,2024-05-01,135332.0
+10123,1004,42.0,Male,Karnataka,Clothing,Mobile,3,4440,31,Credit Card,3.6,2024-05-02,9190.8
+10124,1040,62.0,Male,Maharashtra,Groceries,Cricket Bat,2,35024,14,Cash,4.0,2024-05-03,60241.28
+10125,1027,59.0,Female,Maharashtra,Groceries,T-Shirt,3,16284,36,Credit Card,3.5,2024-05-04,31265.28
+10126,1006,42.0,Female,Gujarat,Groceries,Laptop,1,408340,12,Credit Card,3.2,2024-05-05,35933.92
+10127,1072,35.0,Female,Maharashtra,Clothing,Shoes,4,2680,4,Cash,4.0,2024-05-06,10291.2
+10128,1071,57.0,Female,Tamil Nadu,Clothing,Shoes,4,40125,10,Debit Card,3.9,2024-05-07,144450.0
+10129,1011,25.0,Male,Uttar Pradesh,Groceries,Chair,7,29067,9,Credit Card,3.5,2024-05-08,185156.79
+10130,1033,56.0,Male,Karnataka,Groceries,Cricket Bat,6,2259,12,Cash,2.4,2024-05-09,11927.52
+10131,1032,57.0,Male,Tamil Nadu,Sports,T-Shirt,1,49040,14,Credit Card,2.6,2024-05-10,42174.4
+10132,1047,31.0,Male,Karnataka,Groceries,Rice,2,14000,6,Debit Card,4.9,2024-05-11,26320.0
+10133,1022,49.0,Male,Karnataka,Sports,T-Shirt,1,11540,39,Debit Card,1.4,2024-05-12,7039.4
+10134,1061,55.0,Female,Uttar Pradesh,Furniture,Cricket Bat,3,14778,27,UPI,2.1,2024-05-13,32363.82
+10135,1087,50.0,Male,Gujarat,Clothing,Cricket Bat,1,47304,31,Credit Card,3.0,2024-05-14,32639.76
+10136,1036,40.0,Female,Maharashtra,Groceries,Mobile,1,12121,34,Credit Card,4.3,2024-05-15,7999.86
+10137,1098,32.0,Female,Uttar Pradesh,Clothing,Mobile,7,6872,14,Cash,1.7,2024-05-16,41369.44
+10138,1043,50.0,Female,Tamil Nadu,Clothing,T-Shirt,2,1727,35,Credit Card,2.1,2024-05-17,2245.1
+10139,1085,42.0,Female,Gujarat,Clothing,Rice,3,44532,20,UPI,1.3,2024-05-18,106876.8
+10140,1090,34.0,Male,Tamil Nadu,Furniture,T-Shirt,5,8319,5,Debit Card,3.8,2024-05-19,39515.25
+10141,1034,50.0,Female,Gujarat,Electronics,Cricket Bat,7,23564,0,Debit Card,2.0,2024-05-20,164948.0
+10142,1064,64.0,Female,Tamil Nadu,Groceries,Cricket Bat,5,30332,3,UPI,2.6,2024-05-21,147110.2
+10143,1098,19.0,Female,Uttar Pradesh,Electronics,Chair,7,42581,10,Credit Card,2.8,2024-05-22,268260.3
+10144,1046,31.0,Male,Gujarat,Electronics,Mobile,4,8588,25,Credit Card,4.6,2024-05-23,25764.0
+10145,1077,57.0,Male,Gujarat,Electronics,Chair,7,35049,36,UPI,2.6,2024-05-24,157019.52
+10146,1002,57.0,Male,Karnataka,Clothing,Laptop,6,44462,22,Cash,1.6,2024-05-25,208082.16
+10147,1000,,Female,Karnataka,Sports,Cricket Bat,1,40032,28,Debit Card,3.1,2024-05-26,28823.04
+10148,1004,23.0,Female,Delhi,Clothing,Chair,4,19081,20,UPI,4.9,2024-05-27,61059.2
+10149,1089,23.0,Male,Tamil Nadu,Clothing,T-Shirt,2,1001,26,UPI,3.4,2024-05-28,1481.48
+10150,1013,20.0,Female,Karnataka,Electronics,Mobile,5,22544,38,Credit Card,4.9,2024-05-29,69886.4
+10151,1026,24.0,Male,Delhi,Clothing,Mobile,7,42158,39,Debit Card,4.4,2024-05-30,180014.66
+10152,1008,25.0,Male,Karnataka,Electronics,Rice,1,18161,12,Credit Card,1.1,2024-05-31,15981.68
+10153,1078,59.0,Female,Tamil Nadu,Sports,T-Shirt,2,2981,22,UPI,3.6,2024-06-01,4650.36
+10154,1014,32.0,Female,Gujarat,Groceries,Rice,6,29963,15,Cash,2.1,2024-06-02,152811.3
+10155,1089,64.0,Female,Maharashtra,Electronics,Chair,2,45926,29,Debit Card,3.2,2024-06-03,65214.92
+10156,1041,46.0,Female,Tamil Nadu,Sports,Shoes,1,5722,3,UPI,2.1,2024-06-04,5550.34
+10157,1076,50.0,Male,Uttar Pradesh,Groceries,Laptop,6,1478,39,UPI,2.4,2024-06-05,5409.48
+10158,1050,47.0,Male,Karnataka,Furniture,T-Shirt,2,17732,15,Cash,4.7,2024-06-06,30144.4
+10159,1062,56.0,Male,Karnataka,Electronics,T-Shirt,6,28411,30,UPI,1.8,2024-06-07,119326.2
+10160,1095,44.0,Male,Gujarat,Electronics,T-Shirt,7,5750,24,UPI,4.5,2024-06-08,30590.0
+10161,1051,53.0,Male,Uttar Pradesh,Furniture,Rice,7,45301,11,Debit Card,1.1,2024-06-09,282225.23
+10162,1095,46.0,Female,Gujarat,Furniture,Chair,1,42324,25,Debit Card,1.4,2024-06-10,31743.0
+10163,1003,55.0,Male,Uttar Pradesh,Electronics,T-Shirt,1,7136,36,Debit Card,4.4,2024-06-11,4567.04
+10164,1093,50.0,Male,Maharashtra,Furniture,Shoes,6,39355,32,Credit Card,3.5,2024-06-12,160568.4
+10165,1022,54.0,Male,Karnataka,Clothing,T-Shirt,3,22599,27,Cash,4.0,2024-06-13,49491.81
+10166,1014,,Female,Karnataka,Groceries,Mobile,4,37116,8,Debit Card,1.8,2024-06-14,136586.88
+10167,1042,50.0,Female,Maharashtra,Groceries,Laptop,2,4703,11,Credit Card,3.1,2024-06-15,8371.34
+10168,1028,21.0,Female,Delhi,Groceries,Mobile,2,27873,4,Credit Card,3.9,2024-06-16,53516.16
+10169,1035,39.0,Female,Gujarat,Clothing,Mobile,3,20037,27,Cash,3.5,2024-06-17,43881.03
+10170,1012,19.0,Male,Maharashtra,Furniture,Laptop,3,12732,34,Cash,,2024-06-18,25209.36
+10171,1031,27.0,Male,Gujarat,Sports,Shoes,3,30707,4,UPI,4.8,2024-06-19,88436.16
+10172,1070,22.0,Female,Tamil Nadu,Furniture,Chair,5,26437,33,Credit Card,3.7,2024-06-20,88563.95
+10173,1058,27.0,Female,Karnataka,Electronics,Mobile,5,320,33,Debit Card,4.6,2024-06-21,1072.0
+10174,1085,50.0,Male,Gujarat,Groceries,Chair,6,47094,12,Cash,3.9,2024-06-22,248656.32
+10175,1027,55.0,Male,Uttar Pradesh,Furniture,Mobile,5,4918,38,Credit Card,3.9,2024-06-23,15245.8
+10176,1065,30.0,Female,Gujarat,Sports,Cricket Bat,7,7449,13,Debit Card,1.3,2024-06-24,45364.41
+10177,1041,48.0,Female,Tamil Nadu,Electronics,Laptop,7,5718,10,Credit Card,2.4,2024-06-25,36023.4
+10178,1044,64.0,Female,Karnataka,Clothing,Mobile,1,27564,37,,4.4,2024-06-26,17365.32
+10179,1061,53.0,Female,Maharashtra,Clothing,Cricket Bat,6,42724,3,UPI,1.9,2024-06-27,248653.68
+10180,1056,62.0,Male,Tamil Nadu,Sports,Rice,2,37444,32,Credit Card,1.5,2024-06-28,50923.84
+10181,1005,41.0,Male,Karnataka,Electronics,Cricket Bat,4,18355,6,Debit Card,2.3,2024-06-29,69014.8
+10182,1027,32.0,Male,Gujarat,Groceries,T-Shirt,1,24399,7,Cash,1.9,2024-06-30,22691.07
+10183,1027,46.0,Female,Delhi,Furniture,Mobile,2,48075,36,UPI,4.7,2024-07-01,61536.0
+10184,1043,25.0,Female,Delhi,Electronics,Cricket Bat,2,1562,9,Debit Card,4.5,2024-07-02,2842.84
+10185,1083,22.0,Male,Uttar Pradesh,Clothing,Chair,6,16005,14,Debit Card,3.0,2024-07-03,82585.8
+10186,1029,46.0,Male,Karnataka,Sports,Rice,3,25020,37,Debit Card,1.2,2024-07-04,47287.8
+10187,1061,64.0,Male,Delhi,Sports,Shoes,3,16352,14,Credit Card,3.9,2024-07-05,42188.16
+10188,1074,21.0,Male,Maharashtra,Furniture,Mobile,1,41104,4,Cash,3.5,2024-07-06,39459.84
+10189,1091,29.0,Female,Karnataka,Sports,T-Shirt,3,40681,28,Debit Card,,2024-07-07,87870.96
+10190,1088,62.0,Male,Maharashtra,Sports,Shoes,2,34936,18,Credit Card,3.2,2024-07-08,57295.04
+10191,1061,19.0,Male,Maharashtra,Electronics,Cricket Bat,3,5853,9,Cash,2.3,2024-07-09,15978.69
+10192,1096,44.0,Male,Delhi,Groceries,Shoes,5,40105,11,Cash,3.1,2024-07-10,178467.25
+10193,1000,48.0,Male,Karnataka,Furniture,Shoes,3,14275,3,Credit Card,4.9,2024-07-11,41540.25
+10194,1026,53.0,Male,Gujarat,Electronics,Rice,2,6291,30,Credit Card,3.8,2024-07-12,8807.4
+10195,1061,53.0,Male,Tamil Nadu,Groceries,Shoes,6,17998,17,Debit Card,,2024-07-13,89630.04
+10196,1076,43.0,Male,Delhi,Electronics,Shoes,1,19082,15,Cash,2.0,2024-07-14,16219.7
+10197,1002,60.0,Female,Delhi,Electronics,Mobile,4,14722,39,UPI,4.0,2024-07-15,35921.68
+10198,1069,44.0,Female,Gujarat,Sports,Rice,3,1101,35,Credit Card,4.0,2024-07-16,2146.95
+10199,1071,22.0,Female,Karnataka,Groceries,T-Shirt,7,47745,24,Cash,2.3,2024-07-17,254003.4
+10200,1026,37.0,Female,Karnataka,Furniture,Cricket Bat,7,43100,22,Cash,2.9,2024-07-18,235326.0
+10201,1008,28.0,Male,Maharashtra,Furniture,Rice,2,23383,11,Debit Card,2.2,2024-07-19,41621.74
+10202,1061,27.0,Female,Gujarat,Groceries,Rice,4,21535,33,UPI,2.0,2024-07-20,57713.8
+10203,1036,57.0,Female,Gujarat,Sports,Laptop,4,27323,35,,1.1,2024-07-21,71039.8
+10204,1096,55.0,Male,Karnataka,Clothing,Rice,5,37344,36,UPI,2.1,2024-07-22,119500.8
+10205,1050,23.0,Male,Maharashtra,Electronics,Laptop,4,30124,2,UPI,,2024-07-23,118086.08
+10206,1043,25.0,Female,Delhi,Sports,Cricket Bat,7,49730,8,Credit Card,1.0,2024-07-24,320261.2
+10207,1023,40.0,Female,Uttar Pradesh,Groceries,Shoes,6,30834,17,Cash,2.1,2024-07-25,153553.32
+10208,1078,64.0,Male,Tamil Nadu,Electronics,Mobile,2,615,34,Cash,4.5,2024-07-26,811.8
+10209,1058,43.0,Female,Delhi,Furniture,Mobile,2,45346,33,Cash,3.4,2024-07-27,60763.64
+10210,1031,63.0,Male,Karnataka,Clothing,Cricket Bat,3,1291,13,UPI,3.4,2024-07-28,3369.51
+10211,1095,60.0,Male,Tamil Nadu,Furniture,Cricket Bat,3,32364,3,Cash,2.6,2024-07-29,94179.24
+10212,1087,29.0,Male,Uttar Pradesh,Groceries,Chair,3,43728,28,Credit Card,3.7,2024-07-30,94452.48
+10213,1051,43.0,Male,Uttar Pradesh,Electronics,Shoes,7,46316,14,UPI,1.8,2024-07-31,278822.32
+10214,1061,30.0,Female,Maharashtra,Groceries,Cricket Bat,7,6397,27,UPI,4.3,2024-08-01,32688.67
+10215,1057,57.0,Male,Tamil Nadu,Electronics,Rice,7,27956,15,UPI,1.5,2024-08-02,166338.2
+10216,1051,35.0,Male,Maharashtra,Sports,Mobile,7,49523,11,UPI,3.6,2024-08-03,308528.29
+10217,1011,42.0,Female,Delhi,Clothing,T-Shirt,7,8434,4,Credit Card,2.4,2024-08-04,56676.48
+10218,1038,50.0,Male,Gujarat,Sports,Mobile,7,24262,33,Cash,4.0,2024-08-05,113788.78
+10219,1001,64.0,Female,Gujarat,Sports,Laptop,6,6108,0,Credit Card,3.2,2024-08-06,36648.0
+10220,1002,57.0,Female,Gujarat,Groceries,Mobile,7,8087,38,Cash,2.8,2024-08-07,35097.58
+10221,1055,60.0,Female,Tamil Nadu,Clothing,Chair,4,31066,31,Credit Card,1.7,2024-08-08,85742.16
+10222,1080,29.0,Male,Gujarat,Electronics,Shoes,4,3432,25,Debit Card,3.5,2024-08-09,10296.0
+10223,1058,61.0,Female,Delhi,Electronics,Cricket Bat,5,887,16,Debit Card,4.9,2024-08-10,3725.4
+10224,1001,53.0,Female,Maharashtra,Furniture,Shoes,6,39090,26,Debit Card,4.3,2024-08-11,173559.6
+10225,1001,21.0,Male,Tamil Nadu,Electronics,Cricket Bat,3,9973,23,Debit Card,1.2,2024-08-12,23037.63
+10226,1091,22.0,Female,Maharashtra,Groceries,Mobile,1,17106,34,UPI,2.5,2024-08-13,11289.96
+10227,1053,54.0,Female,Tamil Nadu,Sports,T-Shirt,7,20325,38,UPI,4.7,2024-08-14,88210.5
+10228,1086,25.0,Female,Maharashtra,Sports,T-Shirt,5,36544,25,Credit Card,3.0,2024-08-15,137040.0
+10229,1095,59.0,Female,Uttar Pradesh,Sports,Chair,1,35440,37,Credit Card,3.6,2024-08-16,22327.2
+10230,1096,45.0,Female,Maharashtra,Clothing,Laptop,4,39783,22,Debit Card,4.7,2024-08-17,124122.96
+10231,1000,48.0,Male,Gujarat,Electronics,Mobile,5,5133,21,Cash,4.5,2024-08-18,20275.35
+10232,1018,26.0,Female,Uttar Pradesh,Groceries,Cricket Bat,5,7888,3,Debit Card,3.0,2024-08-19,38256.8
+10233,1001,46.0,Female,Maharashtra,Clothing,Mobile,2,15789,8,Credit Card,2.8,2024-08-20,29051.76
+10234,1052,31.0,Male,Tamil Nadu,Furniture,Chair,4,44320,3,Debit Card,2.4,2024-08-21,171961.6
+10235,1043,57.0,Male,Tamil Nadu,Groceries,Rice,4,21698,6,Credit Card,3.9,2024-08-22,81584.48
+10236,1089,58.0,Male,Tamil Nadu,Groceries,Rice,6,37580,22,Debit Card,2.1,2024-08-23,175874.4
+10237,1031,39.0,Female,Karnataka,Groceries,Chair,5,29803,1,Cash,2.0,2024-08-24,147524.85
+10238,1069,28.0,Male,Delhi,Sports,Cricket Bat,7,166,23,Debit Card,2.4,2024-08-25,894.74
+10239,1031,40.0,Female,Tamil Nadu,Groceries,Shoes,4,48723,39,Cash,1.7,2024-08-26,118884.12
+10240,1067,18.0,Female,Uttar Pradesh,Electronics,Chair,5,45346,30,Cash,3.8,2024-08-27,158711.0
+10241,1054,63.0,Male,Tamil Nadu,Groceries,Cricket Bat,6,7633,30,Credit Card,3.5,2024-08-28,32058.6
+10242,1074,54.0,Male,Karnataka,Sports,T-Shirt,7,15203,39,,2.9,2024-08-29,64916.81
+10243,1055,38.0,Female,Gujarat,Groceries,Chair,6,4716,33,UPI,2.6,2024-08-30,18958.32
+10244,1016,43.0,Male,Uttar Pradesh,Furniture,Cricket Bat,2,46145,23,UPI,4.6,2024-08-31,71063.3
+10245,1037,63.0,Female,Karnataka,Furniture,Chair,7,38598,25,UPI,1.1,2024-09-01,202639.5
+10246,1023,53.0,Male,Gujarat,Sports,Chair,5,43592,15,Credit Card,4.1,2024-09-02,185266.0
+10247,1068,40.0,Male,Uttar Pradesh,Electronics,Shoes,4,11872,12,UPI,4.6,2024-09-03,41789.44
+10248,1097,18.0,Male,Maharashtra,Electronics,Shoes,4,23949,14,Credit Card,2.8,2024-09-04,82384.56
+10249,1069,57.0,Female,Delhi,Clothing,Cricket Bat,5,49136,26,Credit Card,3.2,2024-09-05,181803.2
+10250,1085,32.0,Male,Delhi,Sports,Cricket Bat,5,13040,3,UPI,4.8,2024-09-06,63244.0
+10251,1010,38.0,Female,Karnataka,Groceries,Laptop,5,17032,15,Cash,1.8,2024-09-07,72386.0
+10252,1015,64.0,Female,Gujarat,Sports,Chair,3,29869,29,Debit Card,3.1,2024-09-08,63620.97
+10253,1096,26.0,Female,Delhi,Clothing,Rice,7,24748,29,Credit Card,2.9,2024-09-09,122997.56
+10254,1072,26.0,Female,Gujarat,Sports,Chair,4,47511,35,UPI,2.0,2024-09-10,123528.6
+10255,1058,27.0,Male,Gujarat,Sports,Chair,7,33066,2,Credit Card,4.3,2024-09-11,226832.76
+10256,1069,43.0,Female,Karnataka,Clothing,Cricket Bat,6,27877,21,Cash,4.6,2024-09-12,132136.98
+10257,1079,58.0,Female,Karnataka,Electronics,Chair,4,32667,21,Cash,4.1,2024-09-13,103227.72
+10258,1092,52.0,Male,Karnataka,Groceries,Mobile,3,49823,11,UPI,1.8,2024-09-14,133027.41
+10259,1002,42.0,Female,Delhi,Clothing,Chair,5,17274,20,Credit Card,1.3,2024-09-15,69096.0
+10260,1019,43.0,Male,Karnataka,Furniture,Mobile,2,42698,3,Debit Card,3.4,2024-09-16,82834.12
+10261,1058,28.0,Female,Delhi,Electronics,Shoes,5,13898,30,Debit Card,1.2,2024-09-17,48643.0
+10262,1035,55.0,Male,Karnataka,Furniture,Rice,5,17658,30,Credit Card,3.7,2024-09-18,61803.0
+10263,1018,19.0,Female,Tamil Nadu,Electronics,Cricket Bat,3,44337,22,Credit Card,3.1,2024-09-19,103748.58
+10264,1089,24.0,Male,Gujarat,Groceries,Chair,7,278,19,Credit Card,3.7,2024-09-20,1576.26
+10265,1066,35.0,Female,Karnataka,Groceries,Mobile,4,20570,14,UPI,3.4,2024-09-21,70760.8
+10266,1018,44.0,Female,Uttar Pradesh,Sports,Mobile,5,17218,22,Cash,2.7,2024-09-22,67150.2
+10267,1019,51.0,Male,Gujarat,Furniture,Shoes,4,22716,27,Debit Card,1.8,2024-09-23,66330.72
+10268,1095,44.0,Male,Gujarat,Electronics,Mobile,1,898,15,UPI,2.2,2024-09-24,763.3
+10269,1070,34.0,Male,Karnataka,Groceries,T-Shirt,6,7701,36,Credit Card,3.1,2024-09-25,29571.84
+10270,1051,60.0,Male,Maharashtra,Clothing,Laptop,7,25463,20,Credit Card,3.6,2024-09-26,142592.8
+10271,1032,61.0,Female,Karnataka,Groceries,Rice,4,2895,14,Cash,4.1,2024-09-27,9958.8
+10272,1039,41.0,Female,Gujarat,Clothing,Shoes,2,32026,16,Credit Card,4.1,2024-09-28,53803.68
+10273,1038,42.0,Male,Uttar Pradesh,Electronics,Shoes,6,45364,36,UPI,4.9,2024-09-29,174197.76
+10274,1081,24.0,Female,Gujarat,Groceries,Chair,2,37456,12,UPI,2.1,2024-09-30,65922.56
+10275,1000,23.0,Male,Uttar Pradesh,Groceries,T-Shirt,5,7397,18,Cash,,2024-10-01,30327.7
+10276,1010,41.0,Male,Delhi,Electronics,Chair,6,3184,29,UPI,2.4,2024-10-02,13563.84
+10277,1091,50.0,Female,Tamil Nadu,Groceries,Chair,4,30429,17,Debit Card,4.0,2024-10-03,101024.28
+10278,1056,46.0,Female,Gujarat,Clothing,Cricket Bat,6,11210,13,UPI,2.8,2024-10-04,58516.2
+10279,1088,60.0,Female,Karnataka,Groceries,Cricket Bat,5,831,35,UPI,4.3,2024-10-05,2700.75
+10280,1049,39.0,Female,Delhi,Furniture,Cricket Bat,3,1229,35,UPI,3.2,2024-10-06,2396.55
+10281,1022,43.0,Female,Tamil Nadu,Sports,T-Shirt,7,28122,19,Debit Card,4.7,2024-10-07,159451.74
+10282,1030,45.0,Female,Karnataka,Clothing,Chair,2,1705,18,Credit Card,4.8,2024-10-08,2796.2
+10283,1093,38.0,Female,Maharashtra,Furniture,Laptop,5,12070,6,UPI,1.3,2024-10-09,56729.0
+10284,1041,24.0,Male,Karnataka,Electronics,Rice,3,43805,3,Cash,2.8,2024-10-10,127472.55
+10285,1098,34.0,Male,Uttar Pradesh,Clothing,Cricket Bat,6,44230,33,Debit Card,3.4,2024-10-11,177804.6
+10286,1006,37.0,Male,Uttar Pradesh,Sports,Cricket Bat,6,29365,1,Cash,2.0,2024-10-12,174428.1
+10287,1015,58.0,Male,Maharashtra,Sports,Shoes,5,32430,4,UPI,2.6,2024-10-13,155664.0
+10288,1089,37.0,Male,Delhi,Electronics,Chair,4,3033,9,Cash,3.7,2024-10-14,11040.12
+10289,1059,39.0,Female,Tamil Nadu,Electronics,Chair,6,15287,31,UPI,1.9,2024-10-15,63288.18
+10290,1001,45.0,Male,Karnataka,Clothing,T-Shirt,4,25891,12,Debit Card,3.4,2024-10-16,91136.32
+10291,1000,57.0,Male,Uttar Pradesh,Groceries,T-Shirt,4,25000,38,Cash,3.8,2024-10-17,62000.0
+10292,1047,24.0,Male,Delhi,Electronics,Cricket Bat,7,5174,4,Cash,1.4,2024-10-18,34769.28
+10293,1011,18.0,Male,Maharashtra,Groceries,Chair,4,46905,9,UPI,3.0,2024-10-19,170734.2
+10294,1068,49.0,Male,Gujarat,Furniture,Laptop,1,26526,9,UPI,2.1,2024-10-20,24138.66
+10295,1036,30.0,Male,Uttar Pradesh,Sports,Rice,7,39967,37,Credit Card,3.9,2024-10-21,176254.47
+10296,1031,47.0,Male,Maharashtra,Groceries,Chair,3,993,26,UPI,1.8,2024-10-22,2204.46
+10297,1008,40.0,Female,Karnataka,Sports,Shoes,3,34258,20,UPI,4.6,2024-10-23,82219.2
+10298,1098,36.0,Female,Tamil Nadu,Groceries,Chair,6,19873,7,Credit Card,2.7,2024-10-24,110891.34
+10299,1018,49.0,Male,Uttar Pradesh,Furniture,Mobile,6,4339,0,UPI,1.8,2024-10-25,26034.0
+10300,1047,47.0,Female,Uttar Pradesh,Electronics,T-Shirt,4,20963,27,UPI,2.8,2024-10-26,61211.96
+10301,1079,46.0,Female,Karnataka,Furniture,Shoes,7,3532,38,Credit Card,2.6,2024-10-27,15328.88
+10302,1002,62.0,Female,Gujarat,Electronics,Rice,7,35239,13,Debit Card,2.7,2024-10-28,214605.51
+10303,1019,46.0,Female,Delhi,Electronics,Cricket Bat,1,1615,20,Debit Card,3.3,2024-10-29,1292.0
+10304,1023,47.0,Male,Tamil Nadu,Sports,Shoes,4,31770,29,UPI,3.1,2024-10-30,90226.8
+10305,1053,33.0,Female,Uttar Pradesh,Furniture,Chair,1,48774,20,UPI,1.6,2024-10-31,39019.2
+10306,1032,57.0,Female,Tamil Nadu,Groceries,Cricket Bat,4,39194,8,Credit Card,1.3,2024-11-01,144233.92
+10307,1023,36.0,Female,Uttar Pradesh,Furniture,Chair,2,14705,16,Credit Card,3.9,2024-11-02,24704.4
+10308,1074,35.0,Male,Tamil Nadu,Sports,Cricket Bat,2,5686,4,Debit Card,3.2,2024-11-03,10917.12
+10309,1071,18.0,Male,Maharashtra,Electronics,Rice,5,35785,30,Cash,2.4,2024-11-04,125247.5
+10310,1035,31.0,Male,Uttar Pradesh,Sports,T-Shirt,4,48769,39,UPI,4.2,2024-11-05,118996.36
+10311,1037,64.0,Male,Tamil Nadu,Clothing,Rice,7,31286,37,Cash,2.6,2024-11-06,137971.26
+10312,1083,19.0,Male,Delhi,Clothing,Mobile,6,27028,18,Cash,4.2,2024-11-07,132977.76
+10313,1098,45.0,Male,Maharashtra,Groceries,Laptop,3,32828,35,Credit Card,2.2,2024-11-08,64014.6
+10314,1088,47.0,Male,Maharashtra,Sports,T-Shirt,5,17651,32,UPI,1.3,2024-11-09,60013.4
+10315,1098,55.0,Female,Delhi,Groceries,Rice,6,21593,12,UPI,4.7,2024-11-10,114011.04
+10316,1024,21.0,Female,Tamil Nadu,Groceries,Mobile,2,20811,13,Credit Card,2.6,2024-11-11,36211.14
+10317,1092,18.0,Female,Karnataka,Clothing,Laptop,4,20139,32,Cash,4.2,2024-11-12,54778.08
+10318,1017,25.0,Male,Delhi,Groceries,Mobile,5,36661,28,Credit Card,2.1,2024-11-13,131979.6
+10319,1081,46.0,Male,Tamil Nadu,Clothing,Chair,4,10047,35,Debit Card,3.6,2024-11-14,26122.2
+10320,1065,56.0,Male,Delhi,Electronics,Chair,2,32435,9,UPI,4.5,2024-11-15,59031.7
+10321,1053,20.0,Male,Delhi,Sports,Cricket Bat,5,15959,30,Debit Card,1.2,2024-11-16,55856.5
+10322,1034,,Male,Uttar Pradesh,Groceries,T-Shirt,2,23222,5,Credit Card,4.3,2024-11-17,44121.8
+10323,1079,27.0,Female,Tamil Nadu,Clothing,Chair,1,1677,0,UPI,3.3,2024-11-18,1677.0
+10324,1060,27.0,Female,Karnataka,Furniture,Shoes,2,42356,6,Debit Card,3.4,2024-11-19,79629.28
+10325,1040,36.0,Male,Uttar Pradesh,Groceries,Mobile,7,28450,26,Debit Card,3.1,2024-11-20,147371.0
+10326,1099,63.0,Male,Delhi,Electronics,T-Shirt,7,42032,20,Cash,4.5,2024-11-21,235379.2
+10327,1032,51.0,Male,Gujarat,Electronics,Shoes,4,33898,27,UPI,1.2,2024-11-22,98982.16
+10328,1067,50.0,Male,Delhi,Furniture,Chair,3,31998,15,Debit Card,2.0,2024-11-23,81594.9
+10329,1032,40.0,Female,Delhi,Clothing,Cricket Bat,2,15981,22,Debit Card,4.5,2024-11-24,24930.36
+10330,1013,45.0,Male,Tamil Nadu,Groceries,Rice,6,10885,19,Cash,4.0,2024-11-25,52901.1
+10331,1020,49.0,Male,Tamil Nadu,Clothing,Cricket Bat,7,6791,37,Debit Card,1.1,2024-11-26,29948.31
+10332,1047,24.0,Male,Uttar Pradesh,Electronics,Shoes,3,17397,24,Debit Card,3.1,2024-11-27,39665.16
+10333,1019,46.0,Male,Karnataka,Clothing,Laptop,1,6458,27,Debit Card,3.1,2024-11-28,4714.34
+10334,1007,25.0,Female,Uttar Pradesh,Electronics,Chair,5,19681,4,Cash,2.6,2024-11-29,94468.8
+10335,1006,18.0,Male,Maharashtra,Clothing,Shoes,5,1562,20,Debit Card,2.2,2024-11-30,6248.0
+10336,1066,,Male,Delhi,Furniture,Laptop,7,15611,17,Debit Card,3.7,2024-12-01,90699.91
+10337,1016,41.0,Female,Gujarat,Sports,Laptop,3,10670,5,UPI,,2024-12-02,30409.5
+10338,1032,40.0,Female,Delhi,Furniture,Mobile,7,48765,28,UPI,4.2,2024-12-03,245775.6
+10339,1047,25.0,Female,Delhi,Furniture,T-Shirt,5,44514,18,Cash,4.2,2024-12-04,182507.4
+10340,1075,64.0,Male,Uttar Pradesh,Sports,Mobile,2,15574,32,Credit Card,2.7,2024-12-05,21180.64
+10341,1058,54.0,Male,Gujarat,Sports,Chair,3,7137,0,UPI,2.1,2024-12-06,21411.0
+10342,1085,20.0,Female,Gujarat,Groceries,Laptop,4,28229,2,Cash,2.1,2024-12-07,110657.68
+10343,1021,50.0,Female,Gujarat,Groceries,Shoes,2,42367,20,Debit Card,2.9,2024-12-08,67787.2
+10344,1029,45.0,Female,Uttar Pradesh,Furniture,Rice,2,13486,34,Debit Card,3.9,2024-12-09,17801.52
+10345,1037,64.0,Female,Delhi,Furniture,Laptop,2,6321,39,Cash,2.4,2024-12-10,7711.62
+10346,1050,25.0,Female,Uttar Pradesh,Electronics,Shoes,4,23574,2,Debit Card,3.4,2024-12-11,92410.08
+10347,1053,51.0,Female,Tamil Nadu,Electronics,Rice,1,40637,24,Debit Card,2.5,2024-12-12,30884.12
+10348,1007,52.0,Male,Tamil Nadu,Groceries,Mobile,6,49939,37,Credit Card,2.2,2024-12-13,188769.42
+10349,1026,49.0,Male,Uttar Pradesh,Groceries,Mobile,7,47224,19,Debit Card,1.1,2024-12-14,267760.08
+10350,1026,41.0,Male,Gujarat,Electronics,T-Shirt,5,21145,33,UPI,1.0,2024-12-15,70835.75
+10351,1097,31.0,Female,Delhi,Electronics,Shoes,7,25883,20,Debit Card,1.9,2024-12-16,144944.8
+10352,1020,49.0,Female,Uttar Pradesh,Clothing,Laptop,3,40257,22,Cash,2.6,2024-12-17,94201.38
+10353,1029,63.0,Female,Uttar Pradesh,Clothing,Cricket Bat,1,5022,5,Credit Card,4.4,2024-12-18,4770.9
+10354,1096,60.0,Female,Uttar Pradesh,Electronics,Mobile,3,46507,12,Debit Card,4.2,2024-12-19,122778.48
+10355,1027,33.0,Female,Maharashtra,Clothing,Mobile,7,22806,22,Cash,2.1,2024-12-20,124520.76
+10356,1063,21.0,Female,Tamil Nadu,Sports,T-Shirt,5,42871,8,UPI,2.0,2024-12-21,197206.6
+10357,1096,54.0,Male,Gujarat,Groceries,Rice,4,32579,16,Debit Card,1.9,2024-12-22,109465.44
+10358,1068,38.0,Male,Karnataka,Groceries,T-Shirt,7,5278,1,Credit Card,2.4,2024-12-23,36576.54
+10359,1060,31.0,Female,Gujarat,Electronics,Laptop,2,30122,18,Debit Card,3.0,2024-12-24,49400.08
+10360,1047,48.0,Male,Karnataka,Furniture,Shoes,7,15340,18,Cash,2.8,2024-12-25,88051.6
+10361,1018,35.0,Female,Maharashtra,Electronics,Chair,2,26320,6,Credit Card,1.9,2024-12-26,49481.6
+10362,1003,24.0,Male,Uttar Pradesh,Clothing,Chair,4,36836,19,Debit Card,1.5,2024-12-27,119348.64
+10363,1034,27.0,Female,Maharashtra,Furniture,Shoes,7,2816,8,UPI,1.1,2024-12-28,18135.04
+10364,1063,24.0,Female,Maharashtra,Clothing,Rice,1,16674,16,Credit Card,,2024-12-29,14006.16
+10365,1048,50.0,Male,Delhi,Sports,Mobile,1,46379,26,UPI,3.8,2024-12-30,34320.46
+10366,1016,40.0,Male,Tamil Nadu,Clothing,Rice,3,17819,1,Cash,2.0,2024-12-31,52922.43
+10367,1043,38.0,Female,Karnataka,Sports,Mobile,4,8281,35,Debit Card,2.9,2025-01-01,21530.6
+10368,1091,36.0,Female,Uttar Pradesh,Sports,Mobile,1,45863,18,UPI,3.4,2025-01-02,37607.66
+10369,1029,36.0,Male,Karnataka,Clothing,Chair,7,44166,16,Cash,4.5,2025-01-03,259696.08
+10370,1092,53.0,Male,Gujarat,Clothing,Rice,4,49630,4,Debit Card,4.6,2025-01-04,190579.2
+10371,1045,46.0,Female,Karnataka,Sports,T-Shirt,5,20313,38,Cash,4.0,2025-01-05,62970.3
+10372,1005,35.0,Male,Gujarat,Furniture,Mobile,2,6480,17,UPI,1.1,2025-01-06,10756.8
+10373,1098,19.0,Female,Tamil Nadu,Sports,Cricket Bat,7,715,6,Cash,3.3,2025-01-07,4704.7
+10374,1036,18.0,Female,Gujarat,Groceries,Cricket Bat,2,563,16,Credit Card,4.1,2025-01-08,945.84
+10375,1023,,Female,Karnataka,Sports,T-Shirt,2,32073,38,Debit Card,1.1,2025-01-09,39770.52
+10376,1092,22.0,Female,Karnataka,Furniture,Cricket Bat,4,9258,35,Cash,3.2,2025-01-10,24070.8
+10377,1045,37.0,Male,Gujarat,Groceries,Laptop,4,20751,39,UPI,4.4,2025-01-11,50632.44
+10378,1052,28.0,Male,Maharashtra,Electronics,Mobile,3,3258,3,Debit Card,2.9,2025-01-12,9480.78
+10379,1094,59.0,Male,Tamil Nadu,Electronics,T-Shirt,2,20108,37,Credit Card,,2025-01-13,25336.08
+10380,1098,19.0,Male,Delhi,Furniture,Rice,3,46302,24,Debit Card,1.0,2025-01-14,105568.56
+10381,1059,20.0,Male,Uttar Pradesh,Sports,Mobile,2,5038,4,Credit Card,2.7,2025-01-15,9672.96
+10382,1096,40.0,Male,Karnataka,Clothing,T-Shirt,3,38285,29,Debit Card,1.6,2025-01-16,81547.05
+10383,1062,29.0,Male,Uttar Pradesh,Furniture,Chair,3,22488,11,Cash,3.7,2025-01-17,60042.96
+10384,1084,37.0,Female,Delhi,Groceries,Rice,5,8981,3,,3.8,2025-01-18,43557.85
+10385,1031,22.0,Male,Uttar Pradesh,Groceries,Chair,3,5703,23,UPI,1.7,2025-01-19,13173.93
+10386,1086,54.0,Male,Delhi,Electronics,Mobile,4,35080,28,Credit Card,4.6,2025-01-20,101030.4
+10387,1032,55.0,Female,Gujarat,Groceries,Rice,3,22604,8,UPI,2.8,2025-01-21,62387.04
+10388,1066,47.0,Male,Maharashtra,Furniture,Cricket Bat,2,16866,3,Cash,1.6,2025-01-22,32720.04
+10389,1017,26.0,Male,Karnataka,Groceries,T-Shirt,3,28486,23,Credit Card,4.1,2025-01-23,65802.66
+10390,1024,51.0,Female,Delhi,Furniture,Mobile,1,11795,13,UPI,4.2,2025-01-24,10261.65
+10391,1094,61.0,Male,Uttar Pradesh,Clothing,Laptop,6,17896,4,,3.6,2025-01-25,103080.96
+10392,1053,52.0,Male,Karnataka,Electronics,Rice,2,42643,17,UPI,4.4,2025-01-26,70787.38
+10393,1057,39.0,Male,Maharashtra,Groceries,Rice,1,14659,18,UPI,3.9,2025-01-27,12020.38
+10394,1066,61.0,Female,Gujarat,Furniture,Shoes,2,39014,11,UPI,4.5,2025-01-28,69444.92
+10395,1045,41.0,Male,Karnataka,Sports,Mobile,4,33239,17,Credit Card,2.7,2025-01-29,110353.48
+10396,1023,34.0,Male,Delhi,Electronics,Mobile,6,38433,16,UPI,4.0,2025-01-30,193702.32
+10397,1031,27.0,Female,Maharashtra,Clothing,Chair,6,8902,29,Credit Card,5.0,2025-01-31,37922.52
+10398,1046,47.0,Male,Uttar Pradesh,Furniture,Shoes,4,8407,23,UPI,3.9,2025-02-01,25893.56
+10399,1085,63.0,Female,Maharashtra,Clothing,Cricket Bat,6,40305,10,Cash,1.5,2025-02-02,217647.0
+10400,1022,40.0,Female,Maharashtra,Clothing,Chair,4,33314,34,Cash,3.1,2025-02-03,87948.96
+10401,1065,49.0,Male,Tamil Nadu,Groceries,Shoes,1,34259,22,UPI,3.3,2025-02-04,26722.02
+10402,1026,34.0,Female,Maharashtra,Groceries,Chair,5,11616,16,Debit Card,1.7,2025-02-05,48787.2
+10403,1001,34.0,Female,Maharashtra,Furniture,Cricket Bat,2,29186,0,Cash,4.9,2025-02-06,58372.0
+10404,1089,31.0,Male,Karnataka,Sports,Shoes,4,48322,14,Credit Card,1.7,2025-02-07,166227.68
+10405,1016,26.0,Female,Uttar Pradesh,Furniture,Shoes,2,30580,31,UPI,1.7,2025-02-08,42200.4
+10406,1032,57.0,Female,Karnataka,Sports,Laptop,1,44759,8,Credit Card,4.7,2025-02-09,41178.28
+10407,1008,19.0,Male,Karnataka,Clothing,Chair,5,47866,14,Debit Card,2.9,2025-02-10,205823.8
+10408,1042,62.0,Male,Delhi,Electronics,Chair,1,38837,27,UPI,1.3,2025-02-11,28351.01
+10409,1047,42.0,Male,Karnataka,Furniture,Rice,6,9365,23,Cash,3.4,2025-02-12,43266.3
+10410,1038,56.0,Female,Tamil Nadu,Furniture,Cricket Bat,2,48729,34,Credit Card,3.4,2025-02-13,64322.28
+10411,1092,26.0,Male,Tamil Nadu,Sports,T-Shirt,7,5554,21,Cash,1.3,2025-02-14,30713.62
+10412,1041,39.0,Female,Delhi,Clothing,Laptop,5,36018,26,Cash,4.9,2025-02-15,133266.6
+10413,1025,60.0,Female,Gujarat,Clothing,Shoes,6,26281,18,UPI,3.2,2025-02-16,129302.52
+10414,1098,63.0,Female,Uttar Pradesh,Sports,Shoes,5,15486,11,Credit Card,3.2,2025-02-17,68912.7
+10415,1049,21.0,Female,Uttar Pradesh,Clothing,Shoes,6,39282,19,Debit Card,3.1,2025-02-18,190910.52
+10416,1024,43.0,Female,Karnataka,Groceries,Laptop,1,37525,0,Cash,3.4,2025-02-19,37525.0
+10417,1023,46.0,Female,Karnataka,Electronics,Shoes,4,43354,20,,2.1,2025-02-20,138732.8
+10418,1012,62.0,Female,Gujarat,Furniture,Shoes,2,24427,0,UPI,2.1,2025-02-21,48854.0
+10419,1059,51.0,Male,Karnataka,Electronics,Cricket Bat,3,21281,9,Debit Card,3.0,2025-02-22,58097.13
+10420,1006,40.0,Male,Uttar Pradesh,Furniture,Mobile,3,47762,31,UPI,4.2,2025-02-23,98867.34
+10421,1056,,Female,Maharashtra,Groceries,Mobile,1,21552,38,Cash,1.2,2025-02-24,13362.24
+10422,1035,28.0,Female,Tamil Nadu,Clothing,Rice,2,38348,21,UPI,3.4,2025-02-25,60589.84
+10423,1044,23.0,Male,Maharashtra,Sports,Rice,2,40901,17,Credit Card,4.2,2025-02-26,67895.66
+10424,1019,35.0,Female,Maharashtra,Groceries,Shoes,1,33851,31,Credit Card,1.6,2025-02-27,23357.19
+10425,1064,38.0,Male,Uttar Pradesh,Electronics,Cricket Bat,2,22091,26,Cash,1.1,2025-02-28,32694.68
+10426,1007,59.0,Male,Maharashtra,Sports,Shoes,4,41411,27,Credit Card,2.3,2025-03-01,120920.12
+10427,1015,,Male,Gujarat,Clothing,Rice,1,10016,17,Debit Card,,2025-03-02,8313.28
+10428,1013,,Female,Delhi,Groceries,Laptop,4,10243,38,UPI,1.6,2025-03-03,25402.64
+10429,1075,55.0,Female,Karnataka,Sports,Laptop,2,25955,28,Cash,2.7,2025-03-04,37375.2
+10430,1086,51.0,Male,Delhi,Groceries,T-Shirt,1,15681,17,Debit Card,3.2,2025-03-05,13015.23
+10431,1014,34.0,Male,Tamil Nadu,Groceries,Mobile,2,2007,7,UPI,3.4,2025-03-06,3733.02
+10432,1091,54.0,Male,Karnataka,Clothing,Cricket Bat,1,29524,30,Debit Card,2.1,2025-03-07,20666.8
+10433,1097,42.0,Male,Maharashtra,Furniture,Chair,2,23408,33,Cash,2.6,2025-03-08,31366.72
+10434,1065,55.0,Male,Tamil Nadu,Sports,Mobile,4,42084,6,Cash,4.1,2025-03-09,158235.84
+10435,1031,29.0,Female,Karnataka,Clothing,Chair,7,41605,35,Debit Card,4.8,2025-03-10,189302.75
+10436,1086,40.0,Male,Gujarat,Groceries,T-Shirt,4,46625,17,UPI,4.4,2025-03-11,154795.0
+10437,1062,59.0,Female,Gujarat,Clothing,T-Shirt,2,37042,37,Credit Card,3.3,2025-03-12,46672.92
+10438,1085,39.0,Male,Gujarat,Furniture,Shoes,1,27057,8,Credit Card,2.6,2025-03-13,24892.44
+10439,1050,38.0,Female,Gujarat,Sports,Rice,3,25564,8,Debit Card,2.3,2025-03-14,70556.64
+10440,1024,44.0,Female,Maharashtra,Furniture,T-Shirt,4,48576,7,Cash,1.5,2025-03-15,180702.72
+10441,1057,48.0,Female,Delhi,Electronics,T-Shirt,4,23749,34,UPI,1.4,2025-03-16,62697.36
+10442,1062,23.0,Female,Karnataka,Sports,Chair,6,42165,17,UPI,3.8,2025-03-17,209981.7
+10443,1061,44.0,Female,Maharashtra,Furniture,Rice,3,27225,4,Cash,2.0,2025-03-18,78408.0
+10444,1021,57.0,Female,Gujarat,Groceries,T-Shirt,2,34858,13,Credit Card,2.0,2025-03-19,60652.92
+10445,1057,51.0,Male,Delhi,Sports,Mobile,7,5696,27,UPI,5.0,2025-03-20,29106.56
+10446,1057,29.0,Female,Tamil Nadu,Sports,T-Shirt,1,16474,29,Debit Card,1.8,2025-03-21,11696.54
+10447,1085,62.0,Male,Tamil Nadu,Clothing,Rice,6,3875,3,Credit Card,1.6,2025-03-22,22552.5
+10448,1048,24.0,Female,Tamil Nadu,Groceries,Shoes,2,27488,38,Debit Card,1.4,2025-03-23,34085.12
+10449,1051,,Female,Gujarat,Electronics,Cricket Bat,5,21129,19,Credit Card,3.3,2025-03-24,85572.45
+10450,1041,62.0,Male,Tamil Nadu,Furniture,Rice,7,18545,24,Cash,3.5,2025-03-25,98659.4
+10451,1069,34.0,Female,Uttar Pradesh,Clothing,Chair,4,48574,27,Debit Card,2.5,2025-03-26,141836.08
+10452,1014,43.0,Male,Karnataka,Furniture,Cricket Bat,5,14745,11,Debit Card,3.1,2025-03-27,65615.25
+10453,1053,38.0,Male,Karnataka,Electronics,Mobile,4,31205,1,Cash,4.2,2025-03-28,123571.8
+10454,1059,45.0,Male,Gujarat,Electronics,Laptop,4,13768,13,Debit Card,4.3,2025-03-29,47912.64
+10455,1096,63.0,Male,Uttar Pradesh,Sports,Rice,5,16060,21,Credit Card,4.8,2025-03-30,63437.0
+10456,1007,19.0,Female,Maharashtra,Electronics,Shoes,7,11457,30,UPI,4.3,2025-03-31,56139.3
+10457,1052,60.0,Female,Maharashtra,Furniture,Chair,5,37303,22,UPI,3.3,2025-04-01,145481.7
+10458,1059,18.0,Male,Tamil Nadu,Groceries,Mobile,2,15904,19,Cash,1.7,2025-04-02,25764.48
+10459,1004,53.0,Female,Delhi,Groceries,Cricket Bat,6,14726,37,Credit Card,,2025-04-03,55664.28
+10460,1067,43.0,Female,Maharashtra,Sports,Mobile,6,28232,3,Debit Card,1.2,2025-04-04,164310.24
+10461,1005,,Male,Delhi,Furniture,Rice,5,8051,14,Debit Card,3.7,2025-04-05,34619.3
+10462,1095,38.0,Female,Karnataka,Furniture,T-Shirt,2,6549,23,,4.2,2025-04-06,10085.46
+10463,1093,28.0,Male,Delhi,Electronics,Shoes,6,19165,24,Debit Card,3.0,2025-04-07,87392.4
+10464,1046,57.0,Male,Karnataka,Furniture,Rice,2,36067,0,UPI,,2025-04-08,72134.0
+10465,1098,28.0,Female,Uttar Pradesh,Clothing,Laptop,2,39636,6,Cash,3.1,2025-04-09,74515.68
+10466,1054,53.0,Female,Uttar Pradesh,Electronics,Rice,4,9230,30,Debit Card,4.7,2025-04-10,25844.0
+10467,1039,56.0,Female,Gujarat,Clothing,Cricket Bat,6,23924,11,Credit Card,3.4,2025-04-11,127754.16
+10468,1051,57.0,Male,Gujarat,Sports,Cricket Bat,6,41501,4,Debit Card,4.2,2025-04-12,239045.76
+10469,1015,52.0,Male,Tamil Nadu,Groceries,Rice,4,37093,37,UPI,4.2,2025-04-13,93474.36
+10470,1012,51.0,Female,Maharashtra,Sports,Cricket Bat,5,31975,11,Cash,4.7,2025-04-14,142288.75
+10471,1029,64.0,Female,Tamil Nadu,Groceries,T-Shirt,4,49848,38,UPI,4.1,2025-04-15,123623.04
+10472,1018,41.0,Female,Karnataka,Sports,Mobile,6,6154,17,Debit Card,,2025-04-16,30646.92
+10473,1016,39.0,Female,Tamil Nadu,Furniture,Rice,6,34373,1,UPI,1.9,2025-04-17,204175.62
+10474,1062,22.0,Male,Delhi,Clothing,Shoes,7,41921,9,UPI,1.2,2025-04-18,267036.77
+10475,1018,50.0,Female,Karnataka,Groceries,T-Shirt,5,48617,14,Cash,3.1,2025-04-19,209053.1
+10476,1091,53.0,Male,Gujarat,Electronics,Mobile,4,109320,29,Credit Card,1.5,2025-04-20,31046.88
+10477,1057,64.0,Male,Uttar Pradesh,Clothing,Shoes,1,29770,16,Debit Card,4.8,2025-04-21,25006.8
+10478,1054,37.0,Female,Gujarat,Electronics,Shoes,1,49212,3,Cash,2.2,2025-04-22,47735.64
+10479,1089,36.0,Female,Maharashtra,Clothing,Shoes,5,22952,6,Credit Card,4.4,2025-04-23,107874.4
+10480,1089,52.0,Female,Karnataka,Clothing,Mobile,4,23720,30,UPI,2.6,2025-04-24,66416.0
+10481,1061,60.0,Male,Karnataka,Sports,T-Shirt,4,28407,38,Credit Card,2.3,2025-04-25,70449.36
+10482,1022,34.0,Female,Delhi,Groceries,Shoes,2,47651,33,UPI,4.7,2025-04-26,63852.34
+10483,1008,62.0,Female,Maharashtra,Groceries,Shoes,6,1651,5,UPI,2.5,2025-04-27,9410.7
+10484,1011,60.0,Male,Uttar Pradesh,Clothing,Chair,3,48022,37,Cash,2.6,2025-04-28,90761.58
+10485,1000,51.0,Female,Karnataka,Furniture,Rice,7,27912,33,UPI,1.4,2025-04-29,130907.28
+10486,1057,26.0,Male,Karnataka,Furniture,Mobile,5,13899,14,Cash,3.7,2025-04-30,59765.7
+10487,1000,43.0,Female,Delhi,Electronics,Mobile,3,26412,13,Credit Card,2.2,2025-05-01,68935.32
+10488,1033,19.0,Male,Tamil Nadu,Electronics,Cricket Bat,3,39720,5,Credit Card,3.3,2025-05-02,113202.0
+10489,1095,26.0,Female,Uttar Pradesh,Sports,Mobile,5,1549,36,UPI,3.4,2025-05-03,4956.8
+10490,1047,26.0,Female,Gujarat,Clothing,T-Shirt,4,24526,31,Cash,3.9,2025-05-04,67691.76
+10491,1088,57.0,Male,Maharashtra,Electronics,Mobile,5,35527,2,UPI,4.0,2025-05-05,174082.3
+10492,1000,34.0,Male,Karnataka,Electronics,Chair,3,40377,2,Cash,3.1,2025-05-06,118708.38
+10493,1015,18.0,Female,Karnataka,Clothing,Rice,6,31651,21,Cash,2.3,2025-05-07,150025.74
+10494,1060,42.0,Male,Gujarat,Sports,Rice,7,243770,21,Cash,4.3,2025-05-08,134804.81
+10495,1063,60.0,Male,Uttar Pradesh,Electronics,Mobile,7,35589,9,Credit Card,2.2,2025-05-09,226701.93
+10496,1062,57.0,Male,Tamil Nadu,Sports,Shoes,6,45312,2,Cash,3.0,2025-05-10,266434.56
+10497,1068,59.0,Male,Karnataka,Groceries,Laptop,6,9737,11,Credit Card,2.6,2025-05-11,51995.58
+10498,1021,42.0,Female,Uttar Pradesh,Sports,Laptop,4,43358,28,Cash,4.4,2025-05-12,124871.04
+10499,1092,56.0,Female,Gujarat,Furniture,Shoes,1,35793,16,Credit Card,2.7,2025-05-13,30066.12
+10500,1066,52.0,Male,Delhi,Furniture,Shoes,5,9924,6,Debit Card,2.5,2025-05-14,46642.8
+10501,1075,20.0,Male,Tamil Nadu,Sports,Shoes,7,27050,12,Credit Card,3.8,2025-05-15,166628.0
+10502,1025,54.0,Male,Maharashtra,Furniture,T-Shirt,6,23588,1,Credit Card,3.4,2025-05-16,140112.72
+10503,1015,61.0,Male,Karnataka,Groceries,Laptop,5,39108,3,UPI,1.4,2025-05-17,189673.8
+10504,1050,,Female,Uttar Pradesh,Clothing,Shoes,7,49764,9,Cash,3.0,2025-05-18,316996.68
+10505,1085,47.0,Female,Delhi,Furniture,T-Shirt,6,315,38,Debit Card,3.9,2025-05-19,1171.8
+10506,1056,55.0,Male,Maharashtra,Furniture,Cricket Bat,7,40167,23,UPI,5.0,2025-05-20,216500.13
+10507,1028,51.0,Male,Uttar Pradesh,Sports,T-Shirt,4,11623,16,Cash,3.5,2025-05-21,39053.28
+10508,1077,29.0,Male,Uttar Pradesh,Groceries,Laptop,1,10464,5,Debit Card,2.5,2025-05-22,9940.8
+10509,1091,36.0,Female,Maharashtra,Clothing,Mobile,1,3253,18,Debit Card,1.9,2025-05-23,2667.46
+10510,1068,54.0,Male,Delhi,Sports,Cricket Bat,6,23934,4,Debit Card,4.5,2025-05-24,137859.84
+10511,1046,61.0,Female,Gujarat,Sports,Laptop,7,34574,31,Cash,4.3,2025-05-25,166992.42
+10512,1093,34.0,Male,Delhi,Groceries,T-Shirt,4,43166,9,Debit Card,1.9,2025-05-26,157124.24
+10513,1061,27.0,Female,Tamil Nadu,Clothing,Chair,2,34435,8,Debit Card,1.8,2025-05-27,63360.4
+10514,1068,64.0,Male,Karnataka,Groceries,Rice,5,10500,26,UPI,3.9,2025-05-28,38850.0
+10515,1075,29.0,Female,Maharashtra,Clothing,Laptop,5,10445,12,Credit Card,2.3,2025-05-29,45958.0
+10516,1015,33.0,Male,Gujarat,Groceries,Shoes,3,33996,18,Cash,2.2,2025-05-30,83630.16
+10517,1089,41.0,Male,Maharashtra,Sports,T-Shirt,4,19994,20,Credit Card,1.6,2025-05-31,63980.8
+10518,1089,36.0,Male,Maharashtra,Sports,Shoes,7,28999,23,UPI,2.1,2025-06-01,156304.61
+10519,1047,25.0,Female,Delhi,Electronics,Shoes,3,40735,37,Credit Card,2.7,2025-06-02,76989.15
+10520,1084,48.0,Male,Karnataka,Furniture,Shoes,6,28329,3,Debit Card,3.9,2025-06-03,164874.78
+10521,1038,38.0,Female,Tamil Nadu,Groceries,Shoes,7,5683,23,Debit Card,2.3,2025-06-04,30631.37
+10522,1099,34.0,Female,Uttar Pradesh,Electronics,Shoes,3,4997,34,Cash,2.3,2025-06-05,9894.06
+10523,1032,40.0,Male,Uttar Pradesh,Furniture,Cricket Bat,1,6101,2,,2.1,2025-06-06,5978.98
+10524,1093,54.0,Male,Maharashtra,Groceries,Laptop,5,43981,3,Cash,2.9,2025-06-07,213307.85
+10525,1022,33.0,Male,Karnataka,Clothing,Laptop,7,4667,36,UPI,1.7,2025-06-08,20908.16
+10526,1009,23.0,Female,Gujarat,Furniture,Rice,3,9371,39,Cash,2.9,2025-06-09,17148.93
+10527,1068,25.0,Male,Delhi,Sports,T-Shirt,1,47216,34,UPI,3.8,2025-06-10,31162.56
+10528,1099,42.0,Female,Karnataka,Electronics,Chair,4,11803,30,Debit Card,1.1,2025-06-11,33048.4
+10529,1033,35.0,Female,Karnataka,Furniture,Cricket Bat,3,13429,24,Credit Card,1.0,2025-06-12,30618.12
+10530,1051,42.0,Male,Delhi,Furniture,T-Shirt,6,35609,39,Debit Card,1.3,2025-06-13,130328.94
+10531,1094,29.0,Male,Maharashtra,Sports,Cricket Bat,6,6356,12,Debit Card,3.1,2025-06-14,33559.68
+10532,1009,32.0,Male,Karnataka,Groceries,Laptop,6,328,3,Debit Card,4.4,2025-06-15,1908.96
+10533,1018,43.0,Male,Uttar Pradesh,Clothing,Shoes,7,24846,13,Cash,1.0,2025-06-16,151312.14
+10534,1057,58.0,Male,Delhi,Sports,Rice,5,16778,12,Cash,4.7,2025-06-17,73823.2
+10535,1095,62.0,Male,Gujarat,Clothing,Rice,3,37152,26,Cash,1.4,2025-06-18,82477.44
+10536,1000,43.0,Female,Tamil Nadu,Groceries,Mobile,4,46132,5,Credit Card,4.4,2025-06-19,175301.6
+10537,1068,64.0,Female,Maharashtra,Furniture,Chair,3,46258,16,Cash,2.9,2025-06-20,116570.16
+10538,1003,49.0,Female,Delhi,Clothing,Rice,5,23285,35,UPI,3.6,2025-06-21,75676.25
+10539,1015,27.0,Male,Tamil Nadu,Electronics,Shoes,1,33786,39,Debit Card,3.0,2025-06-22,20609.46
+10540,1023,33.0,Female,Tamil Nadu,Electronics,Laptop,5,11545,34,Credit Card,2.9,2025-06-23,38098.5
+10541,1079,24.0,Female,Gujarat,Sports,Chair,6,33366,16,Credit Card,4.3,2025-06-24,168164.64
+10542,1001,34.0,Female,Karnataka,Groceries,T-Shirt,7,2909,1,Credit Card,4.0,2025-06-25,20159.37
+10543,1091,40.0,Female,Gujarat,Sports,Shoes,1,37829,12,,2.9,2025-06-26,33289.52
+10544,1031,43.0,Female,Karnataka,Sports,Shoes,7,41885,1,Credit Card,1.4,2025-06-27,290263.05
+10545,1090,38.0,Male,Karnataka,Sports,Rice,6,36647,27,UPI,1.5,2025-06-28,160513.86
+10546,1083,39.0,Male,Delhi,Electronics,Chair,2,42918,25,Debit Card,4.2,2025-06-29,64377.0
+10547,1023,24.0,Female,Delhi,Electronics,Laptop,5,34986,21,Credit Card,3.1,2025-06-30,138194.7
+10548,1011,31.0,Female,Maharashtra,Sports,Mobile,5,6491,2,Debit Card,2.9,2025-07-01,31805.9
+10549,1049,32.0,Female,Karnataka,Electronics,Cricket Bat,4,245,34,Cash,3.7,2025-07-02,646.8
+10550,1034,24.0,Male,Tamil Nadu,Groceries,Cricket Bat,3,14029,11,Credit Card,4.4,2025-07-03,37457.43
+10551,1032,26.0,Male,Uttar Pradesh,Sports,Laptop,1,24426,23,Credit Card,3.5,2025-07-04,18808.02
+10552,1032,25.0,Female,Maharashtra,Electronics,Laptop,7,30091,4,Debit Card,4.1,2025-07-05,202211.52
+10553,1060,40.0,Male,Delhi,Clothing,Cricket Bat,1,47785,19,Credit Card,4.1,2025-07-06,38705.85
+10554,1050,46.0,Male,Gujarat,Sports,Mobile,4,37433,38,Credit Card,2.4,2025-07-07,92833.84
+10555,1042,35.0,Female,Maharashtra,Sports,Chair,4,16676,38,Credit Card,2.1,2025-07-08,41356.48
+10556,1011,48.0,Male,Maharashtra,Groceries,Cricket Bat,7,39505,12,UPI,4.2,2025-07-09,243350.8
+10557,1066,47.0,Male,Maharashtra,Furniture,Laptop,3,28564,11,UPI,2.5,2025-07-10,76265.88
+10558,1064,56.0,Female,Maharashtra,Furniture,Rice,7,8343,12,Credit Card,4.6,2025-07-11,51392.88
+10559,1032,52.0,Male,Uttar Pradesh,Groceries,T-Shirt,7,31701,9,UPI,1.3,2025-07-12,201935.37
+10560,1039,35.0,Male,Gujarat,Groceries,Mobile,6,2510,32,Cash,1.2,2025-07-13,10240.8
+10561,1073,59.0,Female,Gujarat,Groceries,Shoes,3,1920,39,Credit Card,4.7,2025-07-14,3513.6
+10562,1042,56.0,Male,Gujarat,Furniture,Mobile,5,35389,15,Cash,3.6,2025-07-15,150403.25
+10563,1043,34.0,Male,Karnataka,Groceries,Rice,6,38750,34,Debit Card,2.5,2025-07-16,153450.0
+10564,1028,31.0,Female,Tamil Nadu,Electronics,Rice,2,34735,2,Cash,4.0,2025-07-17,68080.6
+10565,1012,48.0,Female,Gujarat,Sports,Shoes,3,7565,4,Debit Card,3.7,2025-07-18,21787.2
+10566,1011,41.0,Female,Maharashtra,Sports,Laptop,4,32539,25,Credit Card,,2025-07-19,97617.0
+10567,1094,52.0,Male,Maharashtra,Clothing,Cricket Bat,6,27414,10,Debit Card,1.4,2025-07-20,148035.6
+10568,1045,61.0,Female,Gujarat,Clothing,Chair,3,44329,6,Debit Card,4.2,2025-07-21,125007.78
+10569,1001,62.0,Male,Gujarat,Sports,Mobile,1,19683,9,Cash,4.5,2025-07-22,17911.53
+10570,1034,,Female,Maharashtra,Electronics,Shoes,7,27255,33,Cash,1.7,2025-07-23,127825.95
+10571,1086,20.0,Male,Karnataka,Furniture,Mobile,2,38971,2,Cash,4.4,2025-07-24,76383.16
+10572,1080,54.0,Female,Delhi,Furniture,Rice,5,12297,7,Credit Card,4.5,2025-07-25,57181.05
+10573,1089,60.0,Female,Delhi,Electronics,Cricket Bat,7,29611,30,,3.2,2025-07-26,145093.9
+10574,1007,57.0,Female,Gujarat,Furniture,Mobile,1,15524,10,Cash,3.6,2025-07-27,13971.6
+10575,1092,43.0,Female,Uttar Pradesh,Groceries,Chair,1,48921,6,Credit Card,2.5,2025-07-28,45985.74
+10576,1025,40.0,Male,Gujarat,Sports,Rice,2,340,1,Credit Card,2.1,2025-07-29,673.2
+10577,1073,61.0,Female,Gujarat,Sports,Chair,5,4731,5,Debit Card,3.9,2025-07-30,22472.25
+10578,1089,56.0,Female,Delhi,Electronics,Cricket Bat,4,9699,31,Debit Card,4.4,2025-07-31,26769.24
+10579,1033,32.0,Male,Maharashtra,Furniture,Mobile,6,44562,19,Cash,3.6,2025-08-01,216571.32
+10580,1006,21.0,Female,Gujarat,Clothing,T-Shirt,5,24758,33,Credit Card,3.0,2025-08-02,82939.3
+10581,1067,46.0,Male,Maharashtra,Clothing,Mobile,3,37945,15,Debit Card,1.6,2025-08-03,96759.75
+10582,1057,39.0,Female,Maharashtra,Furniture,Cricket Bat,1,32674,24,UPI,1.2,2025-08-04,24832.24
+10583,1074,42.0,Female,Uttar Pradesh,Clothing,Mobile,3,36636,11,Credit Card,2.8,2025-08-05,97818.12
+10584,1028,30.0,Female,Maharashtra,Electronics,Shoes,4,42010,6,UPI,1.2,2025-08-06,157957.6
+10585,1035,35.0,Male,Delhi,Electronics,Mobile,3,8095,38,Cash,3.3,2025-08-07,15056.7
+10586,1088,50.0,Female,Karnataka,Furniture,Laptop,5,25286,16,Credit Card,2.5,2025-08-08,106201.2
+10587,1020,33.0,Female,Karnataka,Clothing,Mobile,3,29345,10,Cash,4.0,2025-08-09,79231.5
+10588,1035,62.0,Female,Tamil Nadu,Electronics,Mobile,4,22913,5,Cash,2.2,2025-08-10,87069.4
+10589,1009,59.0,Male,Gujarat,Electronics,Chair,4,13376,22,Cash,3.4,2025-08-11,41733.12
+10590,1072,61.0,Male,Delhi,Groceries,T-Shirt,4,20089,26,Cash,3.2,2025-08-12,59463.44
+10591,1023,19.0,Female,Maharashtra,Groceries,Chair,5,12846,5,Cash,1.0,2025-08-13,61018.5
+10592,1063,52.0,Male,Karnataka,Electronics,Chair,4,44343,37,Credit Card,1.3,2025-08-14,111744.36
+10593,1098,59.0,Female,Delhi,Furniture,Rice,1,18657,1,UPI,2.2,2025-08-15,18470.43
+10594,1048,51.0,Female,Karnataka,Sports,Laptop,7,28160,21,Credit Card,4.5,2025-08-16,155724.8
+10595,1098,47.0,Female,Maharashtra,Sports,Chair,4,6668,19,Credit Card,1.6,2025-08-17,21604.32
+10596,1035,30.0,Female,Karnataka,Electronics,Shoes,3,35469,24,Credit Card,3.8,2025-08-18,80869.32
+10597,1081,,Female,Gujarat,Electronics,Cricket Bat,6,19141,14,Debit Card,4.9,2025-08-19,98767.56
+10598,1095,35.0,Female,Gujarat,Electronics,Shoes,3,6180,28,Debit Card,4.2,2025-08-20,13348.8
+10599,1023,49.0,Female,Tamil Nadu,Furniture,Cricket Bat,6,13954,7,,2.0,2025-08-21,77863.32
+10600,1022,49.0,Male,Tamil Nadu,Groceries,Mobile,3,2259,36,UPI,4.6,2025-08-22,4337.28
+10601,1061,52.0,Male,Karnataka,Electronics,Rice,5,27125,32,Credit Card,1.4,2025-08-23,92225.0
+10602,1095,56.0,Male,Delhi,Electronics,Laptop,3,41181,21,Cash,2.9,2025-08-24,97598.97
+10603,1036,63.0,Male,Gujarat,Clothing,Shoes,5,4468,4,Debit Card,4.6,2025-08-25,21446.4
+10604,1011,46.0,Male,Delhi,Furniture,Laptop,5,34185,38,Debit Card,3.6,2025-08-26,105973.5
+10605,1054,46.0,Male,Delhi,Electronics,Shoes,4,27194,17,Credit Card,2.7,2025-08-27,90284.08
+10606,1012,61.0,Male,Karnataka,Clothing,Mobile,1,46140,37,Credit Card,2.2,2025-08-28,29068.2
+10607,1022,33.0,Female,Delhi,Sports,Cricket Bat,6,1330,36,UPI,2.5,2025-08-29,5107.2
+10608,1088,61.0,Female,Gujarat,Electronics,T-Shirt,4,17617,29,UPI,3.0,2025-08-30,50032.28
+10609,1098,64.0,Female,Maharashtra,Electronics,Rice,4,24091,30,Cash,2.3,2025-08-31,67454.8
+10610,1029,27.0,Female,Tamil Nadu,Clothing,Shoes,7,1401,9,Credit Card,4.9,2025-09-01,8924.37
+10611,1016,47.0,Male,Maharashtra,Furniture,Shoes,5,28710,14,Credit Card,4.7,2025-09-02,123453.0
+10612,1061,42.0,Male,Delhi,Electronics,Mobile,5,16027,17,Credit Card,4.5,2025-09-03,66512.05
+10613,1083,56.0,Female,Maharashtra,Sports,Rice,6,34778,22,Debit Card,2.7,2025-09-04,162761.04
+10614,1088,37.0,Female,Gujarat,Electronics,Cricket Bat,3,24566,32,Cash,3.8,2025-09-05,50114.64
+10615,1085,22.0,Male,Gujarat,Sports,Cricket Bat,3,15004,15,UPI,4.6,2025-09-06,38260.2
+10616,1012,18.0,Female,Delhi,Groceries,Shoes,4,40975,37,,4.4,2025-09-07,103257.0
+10617,1058,47.0,Female,Karnataka,Groceries,T-Shirt,2,26181,34,Debit Card,2.7,2025-09-08,34558.92
+10618,1018,20.0,Female,Maharashtra,Sports,T-Shirt,2,24454,33,Debit Card,,2025-09-09,32768.36
+10619,1048,62.0,Female,Karnataka,Furniture,Laptop,3,278610,27,Debit Card,1.3,2025-09-10,61015.59
+10620,1099,31.0,Male,Karnataka,Electronics,Rice,2,18400,1,Cash,3.3,2025-09-11,36432.0
+10621,1011,47.0,Female,Uttar Pradesh,Electronics,Rice,7,29591,29,Credit Card,3.6,2025-09-12,147067.27
+10622,1060,21.0,Female,Delhi,Groceries,Cricket Bat,3,35625,12,UPI,4.4,2025-09-13,94050.0
+10623,1018,35.0,Male,Tamil Nadu,Sports,Laptop,5,26632,15,UPI,2.2,2025-09-14,113186.0
+10624,1075,54.0,Male,Gujarat,Electronics,Mobile,4,6564,4,Debit Card,1.7,2025-09-15,25205.76
+10625,1008,42.0,Female,Gujarat,Electronics,Rice,1,16662,27,Debit Card,2.5,2025-09-16,12163.26
+10626,1070,18.0,Male,Delhi,Furniture,Laptop,4,41956,38,Cash,2.4,2025-09-17,104050.88
+10627,1027,63.0,Female,Tamil Nadu,Clothing,Laptop,3,47992,19,Debit Card,1.5,2025-09-18,116620.56
+10628,1077,32.0,Female,Gujarat,Groceries,Shoes,7,47128,23,UPI,3.7,2025-09-19,254019.92
+10629,1094,26.0,Male,Delhi,Groceries,Cricket Bat,3,42611,26,UPI,3.0,2025-09-20,94596.42
+10630,1051,32.0,Female,Gujarat,Clothing,Laptop,4,8783,29,Credit Card,3.9,2025-09-21,24943.72
+10631,1082,41.0,Female,Karnataka,Electronics,T-Shirt,7,32734,26,Credit Card,2.4,2025-09-22,169562.12
+10632,1015,21.0,Female,Maharashtra,Furniture,T-Shirt,7,160,25,UPI,2.3,2025-09-23,840.0
+10633,1068,29.0,Female,Maharashtra,Furniture,Chair,7,9369,6,UPI,2.9,2025-09-24,61648.02
+10634,1098,54.0,Male,Gujarat,Groceries,Cricket Bat,6,23165,37,Cash,4.5,2025-09-25,87563.7
+10635,1011,54.0,Male,Uttar Pradesh,Furniture,Shoes,3,2995,4,Cash,1.2,2025-09-26,8625.6
+10636,1024,60.0,Female,Tamil Nadu,Clothing,Mobile,2,15423,22,UPI,4.2,2025-09-27,24059.88
+10637,1051,23.0,Male,Tamil Nadu,Electronics,Chair,2,12452,27,Debit Card,2.5,2025-09-28,18179.92
+10638,1084,56.0,Female,Tamil Nadu,Clothing,T-Shirt,3,44743,33,Credit Card,,2025-09-29,89933.43
+10639,1099,63.0,Female,Karnataka,Sports,Shoes,3,49837,14,UPI,4.2,2025-09-30,128579.46
+10640,1052,41.0,Female,Tamil Nadu,Groceries,Chair,6,38691,31,Debit Card,2.4,2025-10-01,160180.74
+10641,1022,28.0,Female,Maharashtra,Furniture,Cricket Bat,2,30990,25,UPI,3.8,2025-10-02,46485.0
+10642,1015,30.0,Female,Karnataka,Sports,Shoes,3,32116,30,Credit Card,1.6,2025-10-03,67443.6
+10643,1056,51.0,Male,Delhi,Furniture,Cricket Bat,3,12062,18,Credit Card,4.6,2025-10-04,29672.52
+10644,1038,42.0,Female,Tamil Nadu,Electronics,Laptop,6,33402,8,Cash,2.6,2025-10-05,184379.04
+10645,1052,24.0,Male,Tamil Nadu,Electronics,Rice,6,19946,28,Cash,2.8,2025-10-06,86166.72
+10646,1041,21.0,Male,Delhi,Electronics,Laptop,4,4111,38,Cash,3.8,2025-10-07,10195.28
+10647,1057,25.0,Female,Tamil Nadu,Furniture,Cricket Bat,6,19882,3,Cash,4.3,2025-10-08,115713.24
+10648,1038,37.0,Female,Delhi,Sports,Shoes,1,2255,2,Credit Card,1.9,2025-10-09,2209.9
+10649,1013,,Female,Karnataka,Electronics,T-Shirt,2,39825,28,Debit Card,3.6,2025-10-10,57348.0
+10650,1094,62.0,Female,Maharashtra,Sports,Mobile,4,9296,10,Debit Card,2.6,2025-10-11,33465.6
+10651,1004,63.0,Female,Delhi,Furniture,T-Shirt,1,43559,32,Debit Card,2.5,2025-10-12,29620.12
+10652,1034,27.0,Male,Uttar Pradesh,Sports,Shoes,3,21809,37,UPI,3.8,2025-10-13,41219.01
+10653,1086,60.0,Female,Delhi,Furniture,Laptop,3,13427,10,Cash,,2025-10-14,36252.9
+10654,1092,51.0,Female,Tamil Nadu,Furniture,Mobile,4,35574,26,Cash,2.4,2025-10-15,105299.04
+10655,1074,43.0,Male,Karnataka,Groceries,Shoes,6,32869,32,Credit Card,4.3,2025-10-16,134105.52
+10656,1017,58.0,Male,Gujarat,Furniture,Cricket Bat,7,42093,20,Credit Card,1.4,2025-10-17,235720.8
+10657,1075,20.0,Female,Karnataka,Furniture,T-Shirt,7,24800,38,UPI,3.7,2025-10-18,107632.0
+10658,1008,23.0,Male,Gujarat,Clothing,Cricket Bat,3,14920,30,UPI,2.0,2025-10-19,31332.0
+10659,1073,22.0,Female,Delhi,Electronics,Mobile,7,10991,37,Debit Card,1.1,2025-10-20,48470.31
+10660,1057,22.0,Male,Maharashtra,Groceries,Mobile,5,34729,1,Credit Card,1.7,2025-10-21,171908.55
+10661,1016,64.0,Male,Uttar Pradesh,Groceries,T-Shirt,4,5369,26,Cash,3.4,2025-10-22,15892.24
+10662,1006,,Female,Karnataka,Groceries,Cricket Bat,1,43980,35,Debit Card,3.8,2025-10-23,28587.0
+10663,1045,26.0,Male,Tamil Nadu,Clothing,Chair,4,48567,10,Cash,1.1,2025-10-24,174841.2
+10664,1012,52.0,Male,Gujarat,Furniture,Cricket Bat,2,8420,17,Debit Card,1.1,2025-10-25,13977.2
+10665,1039,37.0,Male,Tamil Nadu,Electronics,Mobile,6,49689,0,Cash,4.6,2025-10-26,298134.0
+10666,1041,,Male,Maharashtra,Sports,Cricket Bat,6,10840,34,UPI,1.3,2025-10-27,42926.4
+10667,1008,52.0,Male,Gujarat,Furniture,Shoes,4,35997,34,Debit Card,4.6,2025-10-28,95032.08
+10668,1049,,Male,Karnataka,Clothing,Laptop,3,31030,30,Cash,1.9,2025-10-29,65163.0
+10669,1026,34.0,Female,Delhi,Furniture,Chair,3,17385,27,Cash,4.0,2025-10-30,38073.15
+10670,1065,41.0,Female,Tamil Nadu,Furniture,Rice,5,14480,38,Credit Card,,2025-10-31,44888.0
+10671,1004,20.0,Male,Maharashtra,Clothing,Shoes,5,11460,0,Debit Card,4.4,2025-11-01,57300.0
+10672,1028,49.0,Female,Karnataka,Groceries,Laptop,6,5498,24,Cash,3.8,2025-11-02,25070.88
+10673,1036,52.0,Female,Karnataka,Groceries,Rice,5,5629,37,Credit Card,2.6,2025-11-03,17731.35
+10674,1037,55.0,Female,Karnataka,Electronics,T-Shirt,1,29162,19,Cash,1.3,2025-11-04,23621.22
+10675,1082,30.0,Male,Karnataka,Electronics,Rice,5,36786,2,Debit Card,3.9,2025-11-05,180251.4
+10676,1007,64.0,Female,Gujarat,Groceries,Shoes,1,17551,1,UPI,3.5,2025-11-06,17375.49
+10677,1064,42.0,Male,Karnataka,Sports,Cricket Bat,5,49278,17,Debit Card,1.0,2025-11-07,204503.7
+10678,1085,26.0,Female,Tamil Nadu,Furniture,Shoes,6,7037,9,Debit Card,1.0,2025-11-08,38422.02
+10679,1016,21.0,Male,Maharashtra,Sports,Rice,6,39986,4,Cash,4.2,2025-11-09,230319.36
+10680,1070,,Male,Gujarat,Furniture,Mobile,1,49799,8,Cash,2.0,2025-11-10,45815.08
+10681,1088,54.0,Female,Karnataka,Groceries,Laptop,4,10960,1,Debit Card,3.5,2025-11-11,43401.6
+10682,1044,51.0,Female,Uttar Pradesh,Electronics,Laptop,6,25242,33,Credit Card,2.8,2025-11-12,101472.84
+10683,1003,28.0,Male,Uttar Pradesh,Electronics,Rice,4,25379,37,Credit Card,4.5,2025-11-13,63955.08
+10684,1035,58.0,Female,Maharashtra,Sports,Laptop,3,38206,30,Credit Card,4.7,2025-11-14,80232.6
+10685,1069,,Female,Delhi,Electronics,Mobile,1,45340,9,Cash,5.0,2025-11-15,41259.4
+10686,1030,45.0,Female,Delhi,Groceries,Shoes,7,36008,11,Cash,1.6,2025-11-16,224329.84
+10687,1018,46.0,Male,Gujarat,Sports,Laptop,6,40864,35,Debit Card,4.5,2025-11-17,159369.6
+10688,1060,26.0,Male,Gujarat,Furniture,Rice,2,483570,20,UPI,2.1,2025-11-18,77371.2
+10689,1053,20.0,Female,Gujarat,Electronics,Chair,3,14301,5,Cash,3.4,2025-11-19,40757.85
+10690,1038,42.0,Female,Delhi,Clothing,Chair,4,40644,2,Debit Card,3.0,2025-11-20,159324.48
+10691,1090,51.0,Female,Uttar Pradesh,Electronics,T-Shirt,6,37811,9,Debit Card,1.1,2025-11-21,206448.06
+10692,1073,29.0,Male,Delhi,Furniture,Laptop,1,45754,4,UPI,4.7,2025-11-22,43923.84
+10693,1089,59.0,Male,Tamil Nadu,Sports,Shoes,7,9097,25,Credit Card,1.3,2025-11-23,47759.25
+10694,1018,26.0,Female,Karnataka,Furniture,Rice,5,40666,20,Debit Card,3.8,2025-11-24,162664.0
+10695,1038,32.0,Female,Gujarat,Clothing,Laptop,7,20275,25,Debit Card,4.1,2025-11-25,106443.75
+10696,1066,57.0,Female,Uttar Pradesh,Groceries,Cricket Bat,2,40960,37,Debit Card,4.2,2025-11-26,51609.6
+10697,1044,42.0,Female,Maharashtra,Electronics,Mobile,4,3325,25,Credit Card,1.5,2025-11-27,9975.0
+10698,1012,22.0,Female,Maharashtra,Sports,Laptop,3,44678,7,Credit Card,2.8,2025-11-28,124651.62
+10699,1091,28.0,Female,Karnataka,Groceries,Laptop,7,47782,4,UPI,4.3,2025-11-29,321095.04
+10700,1057,51.0,Male,Uttar Pradesh,Furniture,Chair,1,35328,14,Cash,2.2,2025-11-30,30382.08
+10701,1019,41.0,Female,Delhi,Sports,Mobile,2,41605,15,Credit Card,2.9,2025-12-01,70728.5
+10702,1091,32.0,Male,Delhi,Groceries,Rice,1,46788,0,Cash,2.1,2025-12-02,46788.0
+10703,1071,55.0,Female,Tamil Nadu,Sports,Laptop,6,23210,15,Cash,2.9,2025-12-03,118371.0
+10704,1060,25.0,Female,Tamil Nadu,Clothing,Chair,5,10854,36,Credit Card,4.6,2025-12-04,34732.8
+10705,1038,22.0,Male,Delhi,Clothing,T-Shirt,3,26755,2,Debit Card,2.8,2025-12-05,78659.7
+10706,1000,43.0,Male,Maharashtra,Electronics,Mobile,1,43701,30,UPI,3.2,2025-12-06,30590.7
+10707,1002,35.0,Male,Gujarat,Electronics,Chair,4,3214,12,Cash,2.6,2025-12-07,11313.28
+10708,1076,23.0,Male,Maharashtra,Clothing,Chair,6,26602,15,Debit Card,2.8,2025-12-08,135670.2
+10709,1091,54.0,Female,Tamil Nadu,Sports,Shoes,6,49868,20,Credit Card,1.1,2025-12-09,239366.4
+10710,1061,30.0,Male,Karnataka,Clothing,Chair,3,48228,1,Cash,2.1,2025-12-10,143237.16
+10711,1062,45.0,Female,Delhi,Electronics,Shoes,6,20128,26,Cash,2.7,2025-12-11,89368.32
+10712,1024,22.0,Male,Tamil Nadu,Clothing,Laptop,4,17687,37,Cash,3.5,2025-12-12,44571.24
+10713,1055,30.0,Female,Tamil Nadu,Clothing,Laptop,1,42819,25,Debit Card,2.8,2025-12-13,32114.25
+10714,1032,34.0,Female,Gujarat,Sports,T-Shirt,3,35433,37,Debit Card,2.4,2025-12-14,66968.37
+10715,1037,57.0,Female,Delhi,Groceries,Cricket Bat,6,3274,24,Debit Card,2.6,2025-12-15,14929.44
+10716,1005,62.0,Female,Gujarat,Electronics,Cricket Bat,6,35498,10,Cash,2.0,2025-12-16,191689.2
+10717,1057,49.0,Female,Delhi,Sports,Cricket Bat,4,36029,7,Cash,4.7,2025-12-17,134027.88
+10718,1043,46.0,Female,Gujarat,Clothing,Shoes,5,44210,7,UPI,3.1,2025-12-18,20557.65
+10719,1044,20.0,Male,Maharashtra,Clothing,Mobile,5,30535,32,UPI,1.1,2025-12-19,103819.0
+10720,1031,57.0,Female,Karnataka,Groceries,Mobile,7,46072,6,Debit Card,1.1,2025-12-20,303153.76
+10721,1044,51.0,Male,Karnataka,Electronics,T-Shirt,6,7199,37,Debit Card,4.9,2025-12-21,27212.22
+10722,1060,57.0,Male,Delhi,Electronics,Mobile,1,23860,20,Credit Card,1.9,2025-12-22,19088.0
+10723,1046,44.0,Female,Uttar Pradesh,Furniture,Cricket Bat,3,11460,7,Debit Card,4.2,2025-12-23,31973.4
+10724,1020,30.0,Male,Tamil Nadu,Electronics,Cricket Bat,6,10413,20,UPI,1.2,2025-12-24,49982.4
+10725,1079,62.0,Female,Tamil Nadu,Groceries,Chair,2,46370,19,UPI,4.7,2025-12-25,75119.4
+10726,1084,50.0,Male,Delhi,Furniture,Mobile,3,20562,7,UPI,4.5,2025-12-26,57367.98
+10727,1074,23.0,Female,Gujarat,Furniture,Laptop,7,5901,30,Cash,3.3,2025-12-27,28914.9
+10728,1035,41.0,Male,Uttar Pradesh,Clothing,Laptop,5,14230,28,Cash,1.0,2025-12-28,51228.0
+10729,1098,36.0,Female,Maharashtra,Clothing,Chair,6,14371,8,Debit Card,2.0,2025-12-29,79327.92
+10730,1018,33.0,Female,Gujarat,Electronics,Chair,4,16175,14,Credit Card,2.6,2025-12-30,55642.0
+10731,1019,57.0,Female,Gujarat,Furniture,Chair,2,37019,29,Credit Card,2.8,2025-12-31,52566.98
+10732,1056,45.0,Female,Delhi,Clothing,Laptop,6,41779,25,Credit Card,2.2,2026-01-01,188005.5
+10733,1017,50.0,Male,Delhi,Groceries,Cricket Bat,7,19084,9,Cash,1.1,2026-01-02,121565.08
+10734,1046,58.0,Female,Tamil Nadu,Clothing,Chair,1,22659,28,UPI,3.4,2026-01-03,16314.48
+10735,1048,30.0,Male,Delhi,Clothing,T-Shirt,2,12961,15,UPI,3.1,2026-01-04,22033.7
+10736,1013,60.0,Male,Delhi,Furniture,Shoes,7,33534,35,Cash,2.1,2026-01-05,152579.7
+10737,1014,62.0,Male,Delhi,Furniture,Chair,6,16767,19,Credit Card,1.2,2026-01-06,81487.62
+10738,1030,42.0,Female,Tamil Nadu,Sports,Shoes,1,5940,36,Credit Card,5.0,2026-01-07,3801.6
+10739,1000,59.0,Male,Maharashtra,Groceries,Rice,2,3665,21,Debit Card,2.9,2026-01-08,5790.7
+10740,1053,,Male,Maharashtra,Furniture,Chair,1,43294,6,Debit Card,4.0,2026-01-09,40696.36
+10741,1002,44.0,Male,Delhi,Electronics,Laptop,1,21077,22,Credit Card,2.8,2026-01-10,16440.06
+10742,1015,55.0,Female,Tamil Nadu,Groceries,Mobile,2,21218,39,Cash,1.2,2026-01-11,25885.96
+10743,1086,24.0,Female,Maharashtra,Groceries,Chair,2,22741,28,Credit Card,2.2,2026-01-12,32747.04
+10744,1056,22.0,Male,Gujarat,Furniture,Mobile,1,7466,15,Debit Card,2.3,2026-01-13,6346.1
+10745,1074,60.0,Female,Maharashtra,Groceries,Rice,7,26736,37,Credit Card,4.4,2026-01-14,117905.76
+10746,1011,62.0,Female,Maharashtra,Furniture,T-Shirt,5,15730,27,Cash,3.6,2026-01-15,57414.5
+10747,1073,48.0,Male,Tamil Nadu,Clothing,Mobile,2,20156,37,UPI,2.1,2026-01-16,25396.56
+10748,1095,40.0,Male,Gujarat,Sports,Shoes,6,7482,30,Cash,4.9,2026-01-17,31424.4
+10749,1015,59.0,Female,Tamil Nadu,Clothing,Cricket Bat,3,16249,13,Cash,2.3,2026-01-18,42409.89
+10750,1071,27.0,Male,Delhi,Furniture,Chair,4,48739,32,Debit Card,5.0,2026-01-19,132570.08
+10751,1075,49.0,Female,Karnataka,Furniture,Rice,1,46141,8,Cash,5.0,2026-01-20,42449.72
+10752,1023,60.0,Female,Maharashtra,Clothing,Rice,1,1092,26,Cash,1.8,2026-01-21,808.08
+10753,1027,47.0,Female,Karnataka,Electronics,Mobile,4,6958,23,Debit Card,2.3,2026-01-22,21430.64
+10754,1007,56.0,Female,Tamil Nadu,Electronics,T-Shirt,5,2221,12,Debit Card,2.9,2026-01-23,9772.4
+10755,1091,48.0,Female,Tamil Nadu,Electronics,Laptop,4,27260,25,UPI,3.7,2026-01-24,81780.0
+10756,1035,35.0,Female,Tamil Nadu,Furniture,Chair,2,45256,28,Credit Card,3.1,2026-01-25,65168.64
+10757,1089,53.0,Male,Karnataka,Groceries,Rice,4,21006,27,Cash,4.9,2026-01-26,61337.52
+10758,1007,19.0,Male,Tamil Nadu,Furniture,T-Shirt,1,19672,27,Debit Card,3.9,2026-01-27,14360.56
+10759,1057,31.0,Female,Delhi,Groceries,Cricket Bat,4,4236,7,UPI,1.8,2026-01-28,15757.92
+10760,1059,30.0,Female,Tamil Nadu,Clothing,Rice,3,16827,22,Credit Card,1.4,2026-01-29,39375.18
+10761,1049,46.0,Female,Uttar Pradesh,Sports,T-Shirt,6,32267,28,Debit Card,3.8,2026-01-30,139393.44
+10762,1027,29.0,Male,Karnataka,Groceries,Laptop,2,45521,4,Credit Card,1.6,2026-01-31,87400.32
+10763,1091,56.0,Female,Uttar Pradesh,Electronics,Laptop,4,15579,6,Credit Card,4.2,2026-02-01,58577.04
+10764,1040,19.0,Male,Tamil Nadu,Furniture,Rice,1,31476,35,Cash,2.2,2026-02-02,20459.4
+10765,1099,49.0,Female,Delhi,Clothing,Shoes,7,4923,26,Cash,2.3,2026-02-03,25501.14
+10766,1063,30.0,Female,Maharashtra,Electronics,Rice,6,5020,1,,1.0,2026-02-04,29818.8
+10767,1026,63.0,Male,Gujarat,Clothing,Mobile,2,19685,24,Credit Card,3.8,2026-02-05,29921.2
+10768,1062,44.0,Male,Gujarat,Sports,Chair,1,38339,8,Debit Card,1.5,2026-02-06,35271.88
+10769,1016,58.0,Female,Tamil Nadu,Furniture,T-Shirt,5,17372,26,Debit Card,4.1,2026-02-07,64276.4
+10770,1072,34.0,Female,Delhi,Furniture,Rice,3,26719,0,,3.0,2026-02-08,80157.0
+10771,1032,57.0,Female,Karnataka,Sports,Chair,5,9633,22,Debit Card,4.1,2026-02-09,37568.7
+10772,1083,48.0,Male,Uttar Pradesh,Furniture,Mobile,3,39995,9,Credit Card,3.3,2026-02-10,109186.35
+10773,1076,51.0,Male,Uttar Pradesh,Groceries,Chair,4,3820,24,Credit Card,1.3,2026-02-11,11612.8
+10774,1091,41.0,Male,Uttar Pradesh,Clothing,Rice,2,19367,2,Credit Card,4.1,2026-02-12,37959.32
+10775,1028,62.0,Male,Karnataka,Electronics,Laptop,4,15796,5,Credit Card,1.3,2026-02-13,60024.8
+10776,1012,52.0,Male,Gujarat,Sports,T-Shirt,3,30068,5,UPI,2.9,2026-02-14,85693.8
+10777,1045,23.0,Male,Delhi,Groceries,T-Shirt,3,23445,1,Credit Card,1.7,2026-02-15,69631.65
+10778,1034,36.0,Female,Karnataka,Electronics,Laptop,3,25793,17,Cash,4.0,2026-02-16,64224.57
+10779,1005,47.0,Female,Uttar Pradesh,Electronics,Shoes,6,19485,22,Cash,4.6,2026-02-17,91189.8
+10780,1081,24.0,Male,Tamil Nadu,Sports,Rice,1,18222,1,Cash,3.2,2026-02-18,18039.78
+10781,1068,27.0,Female,Maharashtra,Groceries,T-Shirt,2,1464,11,Credit Card,3.1,2026-02-19,2605.92
+10782,1046,58.0,Female,Karnataka,Electronics,Rice,4,2808,21,Cash,4.1,2026-02-20,8873.28
+10783,1024,49.0,Male,Karnataka,Electronics,Mobile,4,13082,36,UPI,1.0,2026-02-21,33489.92
+10784,1065,51.0,Female,Delhi,Groceries,Rice,5,17408,19,Debit Card,4.7,2026-02-22,70502.4
+10785,1009,45.0,Male,Delhi,Furniture,Chair,3,33019,38,Credit Card,1.8,2026-02-23,61415.34
+10786,1055,32.0,Male,Karnataka,Electronics,Laptop,7,25261,23,Cash,4.9,2026-02-24,136156.79
+10787,1029,47.0,Female,Uttar Pradesh,Clothing,Shoes,3,35189,19,UPI,3.9,2026-02-25,85509.27
+10788,1004,54.0,Male,Maharashtra,Groceries,Rice,3,13965,0,Debit Card,4.1,2026-02-26,41895.0
+10789,1032,46.0,Male,Delhi,Electronics,Shoes,7,595,0,UPI,3.6,2026-02-27,4165.0
+10790,1064,39.0,Male,Uttar Pradesh,Sports,Shoes,4,44855,16,Cash,2.9,2026-02-28,150712.8
+10791,1017,21.0,Male,Tamil Nadu,Clothing,Mobile,5,2248,0,UPI,3.3,2026-03-01,11240.0
+10792,1095,37.0,Male,Delhi,Electronics,Cricket Bat,1,33424,29,Debit Card,1.2,2026-03-02,23731.04
+10793,1048,49.0,Male,Uttar Pradesh,Clothing,Laptop,7,13493,2,Cash,3.5,2026-03-03,92561.98
+10794,1010,53.0,Male,Uttar Pradesh,Clothing,Shoes,6,1652,10,Debit Card,3.5,2026-03-04,8920.8
+10795,1084,21.0,Male,Maharashtra,Furniture,T-Shirt,2,35953,23,UPI,4.6,2026-03-05,55367.62
+10796,1025,44.0,Female,Maharashtra,Clothing,Chair,7,33024,21,Credit Card,3.0,2026-03-06,182622.72
+10797,1062,34.0,Female,Tamil Nadu,Furniture,T-Shirt,1,9026,25,Credit Card,1.3,2026-03-07,6769.5
+10798,1088,29.0,Female,Uttar Pradesh,Groceries,Mobile,4,30951,12,Credit Card,2.2,2026-03-08,108947.52
+10799,1085,39.0,Male,Gujarat,Furniture,Mobile,6,23989,0,,3.6,2026-03-09,143934.0
+10800,1058,34.0,Male,Uttar Pradesh,Sports,T-Shirt,6,40030,23,Debit Card,2.0,2026-03-10,184938.6
+10801,1026,27.0,Female,Maharashtra,Electronics,Laptop,6,8155,9,,2.1,2026-03-11,44526.3
+10802,1048,18.0,Female,Gujarat,Groceries,T-Shirt,3,4754,34,Debit Card,4.3,2026-03-12,9412.92
+10803,1076,39.0,Female,Delhi,Groceries,Rice,2,22734,23,Cash,3.3,2026-03-13,35010.36
+10804,1032,43.0,Male,Delhi,Sports,T-Shirt,4,32463,27,Credit Card,3.0,2026-03-14,94791.96
+10805,1097,35.0,Female,Karnataka,Furniture,Chair,4,11568,35,Debit Card,2.3,2026-03-15,30076.8
+10806,1098,31.0,Female,Maharashtra,Electronics,Chair,6,33022,15,Credit Card,3.9,2026-03-16,168412.2
+10807,1000,64.0,Male,Karnataka,Furniture,Cricket Bat,4,40818,39,Credit Card,2.2,2026-03-17,99595.92
+10808,1020,46.0,Female,Gujarat,Clothing,Chair,2,48191,15,Credit Card,3.9,2026-03-18,81924.7
+10809,1054,29.0,Male,Maharashtra,Furniture,T-Shirt,2,17480,16,Debit Card,1.3,2026-03-19,29366.4
+10810,1005,53.0,Male,Tamil Nadu,Groceries,Chair,5,26970,14,UPI,4.5,2026-03-20,115971.0
+10811,1091,52.0,Male,Uttar Pradesh,Electronics,Laptop,7,37494,15,Credit Card,3.0,2026-03-21,223089.3
+10812,1080,29.0,Female,Tamil Nadu,Furniture,Shoes,7,14359,14,Credit Card,2.8,2026-03-22,86441.18
+10813,1068,24.0,Female,Gujarat,Electronics,Chair,5,14973,33,Cash,3.4,2026-03-23,50159.55
+10814,1094,46.0,Male,Maharashtra,Electronics,Rice,1,13116,10,UPI,3.5,2026-03-24,11804.4
+10815,1004,28.0,Female,Gujarat,Clothing,Laptop,7,42237,0,Debit Card,1.5,2026-03-25,295659.0
+10816,1002,50.0,Female,Uttar Pradesh,Clothing,Cricket Bat,2,253,14,Cash,4.0,2026-03-26,435.16
+10817,1052,23.0,Female,Delhi,Groceries,Rice,2,7953,25,Credit Card,2.1,2026-03-27,11929.5
+10818,1022,64.0,Female,Delhi,Sports,T-Shirt,7,12479,3,Cash,4.6,2026-03-28,84732.41
+10819,1052,32.0,Male,Gujarat,Electronics,Shoes,2,15892,4,Cash,4.3,2026-03-29,30512.64
+10820,1036,49.0,Female,Karnataka,Sports,T-Shirt,5,38467,34,Credit Card,2.4,2026-03-30,126941.1
+10821,1073,28.0,Male,Maharashtra,Groceries,Shoes,6,18200,12,UPI,4.2,2026-03-31,96096.0
+10822,1073,40.0,Male,Maharashtra,Electronics,Shoes,6,47653,9,UPI,2.4,2026-04-01,260185.38
+10823,1082,43.0,Female,Delhi,Electronics,T-Shirt,4,11149,10,Cash,1.4,2026-04-02,40136.4
+10824,1016,51.0,Male,Tamil Nadu,Sports,Rice,6,886,17,Credit Card,4.8,2026-04-03,4412.28
+10825,1084,63.0,Female,Uttar Pradesh,Furniture,Rice,3,4468,33,Debit Card,,2026-04-04,8980.68
+10826,1077,51.0,Female,Tamil Nadu,Clothing,Shoes,5,30799,38,Cash,2.8,2026-04-05,95476.9
+10827,1072,46.0,Male,Tamil Nadu,Furniture,Rice,2,47791,22,Debit Card,2.6,2026-04-06,74553.96
+10828,1000,21.0,Male,Gujarat,Sports,Shoes,7,37140,6,Cash,2.3,2026-04-07,244381.2
+10829,1050,34.0,Male,Delhi,Clothing,Shoes,6,27554,38,Cash,4.9,2026-04-08,102500.88
+10830,1044,52.0,Male,Delhi,Furniture,Laptop,5,38862,2,Credit Card,1.5,2026-04-09,190423.8
+10831,1076,30.0,Female,Delhi,Clothing,Mobile,6,23700,11,Credit Card,2.3,2026-04-10,126558.0
+10832,1003,58.0,Female,Gujarat,Electronics,Laptop,1,29338,6,Debit Card,2.9,2026-04-11,27577.72
+10833,1061,56.0,Female,Karnataka,Furniture,T-Shirt,2,25341,25,Debit Card,2.9,2026-04-12,38011.5
+10834,1064,32.0,Male,Tamil Nadu,Clothing,Mobile,1,19910,32,UPI,2.9,2026-04-13,13538.8
+10835,1031,46.0,Male,Gujarat,Clothing,Chair,2,20267,36,Credit Card,1.7,2026-04-14,25941.76
+10836,1033,46.0,Male,Maharashtra,Clothing,T-Shirt,5,21911,14,Cash,1.6,2026-04-15,94217.3
+10837,1091,28.0,Female,Uttar Pradesh,Furniture,Cricket Bat,4,39879,1,Cash,2.0,2026-04-16,157920.84
+10838,1094,49.0,Male,Karnataka,Groceries,Laptop,6,20185,6,UPI,4.7,2026-04-17,113843.4
+10839,1071,19.0,Female,Maharashtra,Furniture,Rice,6,46954,31,Credit Card,1.5,2026-04-18,194389.56
+10840,1038,64.0,Male,Tamil Nadu,Sports,Laptop,3,9361,3,Cash,4.0,2026-04-19,27240.51
+10841,1025,31.0,Female,Delhi,Furniture,Rice,7,18833,19,UPI,4.0,2026-04-20,106783.11
+10842,1033,37.0,Female,Tamil Nadu,Clothing,Mobile,1,39879,35,UPI,4.2,2026-04-21,25921.35
+10843,1053,39.0,Male,Gujarat,Electronics,Cricket Bat,6,29179,31,Cash,4.5,2026-04-22,120801.06
+10844,1002,28.0,Male,Uttar Pradesh,Furniture,Mobile,5,34080,27,Cash,2.1,2026-04-23,124392.0
+10845,1049,44.0,Female,Gujarat,Furniture,Cricket Bat,4,14241,12,Debit Card,1.9,2026-04-24,50128.32
+10846,1011,20.0,Female,Karnataka,Clothing,Laptop,7,9444,0,Credit Card,2.9,2026-04-25,66108.0
+10847,1064,34.0,Male,Karnataka,Electronics,Rice,5,39572,34,Debit Card,2.1,2026-04-26,130587.6
+10848,1053,61.0,Male,Uttar Pradesh,Electronics,Mobile,1,15996,29,UPI,3.9,2026-04-27,11357.16
+10849,1004,45.0,Female,Maharashtra,Sports,Cricket Bat,3,23917,35,Cash,3.5,2026-04-28,46638.15
+10850,1093,46.0,Male,Maharashtra,Furniture,Shoes,6,29913,24,,4.5,2026-04-29,136403.28
+10851,1093,38.0,Female,Karnataka,Electronics,T-Shirt,5,18995,15,UPI,1.3,2026-04-30,80728.75
+10852,1056,64.0,Female,Karnataka,Electronics,T-Shirt,7,243,18,Credit Card,4.7,2026-05-01,1394.82
+10853,1016,33.0,Male,Delhi,Groceries,Mobile,2,10781,0,Cash,2.2,2026-05-02,21562.0
+10854,1046,54.0,Male,Maharashtra,Groceries,Rice,4,7467,4,,3.0,2026-05-03,28673.28
+10855,1022,37.0,Male,Uttar Pradesh,Electronics,Shoes,7,3328,21,Credit Card,2.8,2026-05-04,18403.84
+10856,1078,23.0,Male,Maharashtra,Sports,Mobile,5,4682,23,Debit Card,4.0,2026-05-05,18025.7
+10857,1084,36.0,Male,Delhi,Electronics,Laptop,4,13247,36,UPI,2.7,2026-05-06,33912.32
+10858,1013,22.0,Female,Gujarat,Clothing,Cricket Bat,6,11497,35,Credit Card,4.8,2026-05-07,44838.3
+10859,1065,20.0,Female,Karnataka,Furniture,Laptop,2,38899,35,Debit Card,4.6,2026-05-08,50568.7
+10860,1074,18.0,Male,Karnataka,Sports,T-Shirt,3,37111,3,Credit Card,4.5,2026-05-09,107993.01
+10861,1050,55.0,Male,Delhi,Clothing,Cricket Bat,7,13747,35,UPI,1.3,2026-05-10,62548.85
+10862,1037,32.0,Male,Uttar Pradesh,Sports,Mobile,3,27818,17,Credit Card,4.4,2026-05-11,69266.82
+10863,1063,51.0,Female,Karnataka,Clothing,Laptop,2,44364,15,Debit Card,4.1,2026-05-12,75418.8
+10864,1097,52.0,Male,Tamil Nadu,Furniture,Chair,4,42417,17,UPI,1.4,2026-05-13,140824.44
+10865,1037,42.0,Male,Karnataka,Furniture,Rice,6,48014,21,Cash,1.4,2026-05-14,227586.36
+10866,1049,41.0,Female,Tamil Nadu,Groceries,Shoes,5,19197,1,Debit Card,1.4,2026-05-15,95025.15
+10867,1097,29.0,Female,Delhi,Clothing,Shoes,2,37053,20,Debit Card,1.0,2026-05-16,59284.8
+10868,1081,,Male,Delhi,Groceries,Rice,1,45354,35,UPI,3.2,2026-05-17,29480.1
+10869,1029,32.0,Male,Karnataka,Clothing,Chair,4,40196,38,UPI,4.9,2026-05-18,99686.08
+10870,1078,61.0,Male,Maharashtra,Groceries,T-Shirt,3,49552,38,Cash,2.8,2026-05-19,92166.72
+10871,1090,33.0,Female,Tamil Nadu,Furniture,Cricket Bat,7,17207,28,Debit Card,3.2,2026-05-20,86723.28
+10872,1050,44.0,Male,Uttar Pradesh,Sports,Rice,2,3110,25,UPI,4.9,2026-05-21,4665.0
+10873,1062,25.0,Male,Karnataka,Groceries,Chair,3,5655,20,Cash,2.0,2026-05-22,13572.0
+10874,1097,63.0,Male,Uttar Pradesh,Clothing,Mobile,4,167,16,Cash,4.4,2026-05-23,561.12
+10875,1051,42.0,Female,Karnataka,Clothing,Shoes,3,28512,15,UPI,3.2,2026-05-24,72705.6
+10876,1037,34.0,Female,Maharashtra,Furniture,Chair,2,45053,30,Debit Card,3.3,2026-05-25,63074.2
+10877,1096,46.0,Male,Maharashtra,Clothing,T-Shirt,4,34405,8,Credit Card,2.4,2026-05-26,126610.4
+10878,1087,25.0,Male,Maharashtra,Electronics,T-Shirt,1,49649,30,Credit Card,3.2,2026-05-27,34754.3
+10879,1078,32.0,Female,Gujarat,Sports,Laptop,2,11649,13,Cash,1.3,2026-05-28,20269.26
+10880,1029,44.0,Female,Maharashtra,Groceries,Rice,5,5780,36,Credit Card,4.1,2026-05-29,18496.0
+10881,1050,63.0,Female,Delhi,Sports,Laptop,6,25839,1,Credit Card,2.1,2026-05-30,153483.66
+10882,1080,24.0,Female,Delhi,Furniture,Shoes,2,21309,13,UPI,4.6,2026-05-31,37077.66
+10883,1004,20.0,Female,Gujarat,Groceries,Chair,4,41615,32,Cash,2.5,2026-06-01,113192.8
+10884,1028,46.0,Female,Tamil Nadu,Groceries,Cricket Bat,7,22532,34,Debit Card,1.6,2026-06-02,104097.84
+10885,1003,61.0,Female,Uttar Pradesh,Electronics,Cricket Bat,6,15216,38,Cash,3.8,2026-06-03,56603.52
+10886,1009,41.0,Female,Karnataka,Furniture,T-Shirt,2,20145,19,UPI,1.7,2026-06-04,32634.9
+10887,1055,20.0,Female,Karnataka,Clothing,Cricket Bat,1,26427,1,Credit Card,4.0,2026-06-05,26162.73
+10888,1016,37.0,Male,Gujarat,Electronics,Cricket Bat,7,35809,18,Debit Card,4.9,2026-06-06,205543.66
+10889,1073,,Male,Delhi,Electronics,Shoes,1,43717,36,Cash,4.1,2026-06-07,27978.88
+10890,1016,32.0,Male,Karnataka,Sports,Cricket Bat,5,27005,17,Credit Card,1.1,2026-06-08,112070.75
+10891,1083,42.0,Female,Delhi,Sports,Chair,7,7167,15,Cash,3.4,2026-06-09,42643.65
+10892,1087,47.0,Male,Tamil Nadu,Sports,Cricket Bat,3,32659,3,Debit Card,3.8,2026-06-10,95037.69
+10893,1068,31.0,Female,Uttar Pradesh,Electronics,Mobile,7,43019,11,Cash,4.3,2026-06-11,268008.37
+10894,1033,24.0,Female,Tamil Nadu,Clothing,Cricket Bat,6,18085,28,Cash,1.2,2026-06-12,78127.2
+10895,1005,34.0,Male,Gujarat,Groceries,Cricket Bat,7,27469,6,Cash,2.9,2026-06-13,180746.02
+10896,1052,61.0,Female,Maharashtra,Sports,Laptop,4,17964,13,,3.1,2026-06-14,62514.72
+10897,1065,37.0,Male,Maharashtra,Clothing,Chair,4,22714,11,Debit Card,1.7,2026-06-15,80861.84
+10898,1076,53.0,Male,Maharashtra,Furniture,T-Shirt,3,47994,34,Debit Card,2.3,2026-06-16,95028.12
+10899,1042,26.0,Male,Tamil Nadu,Sports,Laptop,7,15713,4,Credit Card,2.8,2026-06-17,105591.36
+10900,1074,55.0,Female,Karnataka,Groceries,Rice,1,6547,16,Credit Card,4.3,2026-06-18,5499.48
+10901,1022,39.0,Male,Uttar Pradesh,Furniture,Chair,1,5599,31,Credit Card,4.7,2026-06-19,3863.31
+10902,1054,19.0,Female,Maharashtra,Furniture,Mobile,2,39141,9,UPI,3.5,2026-06-20,71236.62
+10903,1079,41.0,Male,Gujarat,Groceries,Chair,5,31415,16,Cash,2.6,2026-06-21,131943.0
+10904,1094,25.0,Male,Gujarat,Sports,Rice,6,1399,4,Cash,2.0,2026-06-22,8058.24
+10905,1074,28.0,Male,Maharashtra,Electronics,Rice,5,39569,8,Debit Card,,2026-06-23,182017.4
+10906,1015,30.0,Female,Maharashtra,Groceries,Rice,7,5094,32,Cash,4.9,2026-06-24,24247.44
+10907,1007,34.0,Female,Uttar Pradesh,Groceries,Shoes,5,29978,35,UPI,4.7,2026-06-25,97428.5
+10908,1003,25.0,Female,Maharashtra,Groceries,T-Shirt,2,15727,35,Credit Card,4.1,2026-06-26,20445.1
+10909,1003,38.0,Male,Uttar Pradesh,Furniture,Cricket Bat,5,7589,17,Debit Card,2.3,2026-06-27,31494.35
+10910,1055,35.0,Male,Gujarat,Clothing,Chair,3,26211,8,Debit Card,4.3,2026-06-28,72342.36
+10911,1024,47.0,Female,Maharashtra,Electronics,Shoes,2,32455,28,Cash,2.6,2026-06-29,46735.2
+10912,1066,35.0,Female,Tamil Nadu,Sports,Cricket Bat,3,8369,13,Debit Card,,2026-06-30,21843.09
+10913,1095,,Female,Tamil Nadu,Sports,Cricket Bat,7,2931,24,Credit Card,4.0,2026-07-01,15592.92
+10914,1066,64.0,Female,Gujarat,Clothing,Mobile,2,44470,14,Debit Card,1.3,2026-07-02,76488.4
+10915,1026,48.0,Female,Uttar Pradesh,Groceries,Rice,7,11919,5,Credit Card,1.2,2026-07-03,79261.35
+10916,1092,55.0,Female,Tamil Nadu,Electronics,T-Shirt,7,24913,28,UPI,2.8,2026-07-04,125561.52
+10917,1031,49.0,Male,Uttar Pradesh,Sports,Mobile,5,21737,14,UPI,2.8,2026-07-05,93469.1
+10918,1049,28.0,Female,Tamil Nadu,Sports,Laptop,3,2096,28,Credit Card,4.6,2026-07-06,4527.36
+10919,1060,62.0,Male,Tamil Nadu,Groceries,Shoes,7,44487,3,Cash,1.5,2026-07-07,302066.73
+10920,1050,42.0,Male,Uttar Pradesh,Clothing,Shoes,3,49529,17,Debit Card,1.5,2026-07-08,123327.21
+10921,1018,50.0,Female,Karnataka,Electronics,T-Shirt,3,3189,38,Cash,1.6,2026-07-09,5931.54
+10922,1020,,Female,Tamil Nadu,Clothing,Cricket Bat,2,33391,15,Debit Card,1.1,2026-07-10,56764.7
+10923,1004,58.0,Male,Maharashtra,Clothing,Shoes,4,20759,10,UPI,1.3,2026-07-11,74732.4
+10924,1081,25.0,Female,Gujarat,Electronics,T-Shirt,5,45278,13,UPI,3.6,2026-07-12,196959.3
+10925,1091,28.0,Female,Karnataka,Electronics,Shoes,7,30529,2,UPI,2.7,2026-07-13,209428.94
+10926,1041,39.0,Male,Uttar Pradesh,Sports,Shoes,3,15832,37,Debit Card,4.1,2026-07-14,29922.48
+10927,1060,41.0,Male,Karnataka,Sports,Rice,6,19606,17,UPI,5.0,2026-07-15,97637.88
+10928,1021,58.0,Male,Delhi,Electronics,Laptop,4,41035,19,UPI,3.6,2026-07-16,132953.4
+10929,1020,34.0,Female,Delhi,Furniture,Rice,7,5290,24,UPI,1.2,2026-07-17,28142.8
+10930,1069,29.0,Male,Tamil Nadu,Sports,Laptop,6,4675,37,UPI,1.4,2026-07-18,17671.5
+10931,1000,63.0,Female,Tamil Nadu,Furniture,Shoes,5,40595,12,Cash,4.5,2026-07-19,178618.0
+10932,1004,49.0,Male,Maharashtra,Electronics,Mobile,5,48246,3,UPI,3.1,2026-07-20,233993.1
+10933,1011,32.0,Male,Gujarat,Sports,Cricket Bat,3,34665,13,UPI,4.3,2026-07-21,90475.65
+10934,1089,33.0,Male,Karnataka,Clothing,Shoes,3,34999,32,Cash,4.4,2026-07-22,71397.96
+10935,1045,39.0,Female,Delhi,Electronics,Laptop,7,23806,27,Cash,4.7,2026-07-23,121648.66
+10936,1033,45.0,Female,Tamil Nadu,Groceries,Laptop,2,47768,36,Debit Card,4.8,2026-07-24,61143.04
+10937,1048,37.0,Male,Gujarat,Furniture,Laptop,4,22984,7,Credit Card,3.2,2026-07-25,85500.48
+10938,1077,50.0,Male,Karnataka,Electronics,Shoes,7,17299,33,UPI,2.4,2026-07-26,81132.31
+10939,1089,27.0,Male,Tamil Nadu,Electronics,T-Shirt,4,44200,4,UPI,4.8,2026-07-27,169728.0
+10940,1044,57.0,Female,Tamil Nadu,Sports,Mobile,3,39534,4,UPI,3.2,2026-07-28,113857.92
+10941,1026,49.0,Male,Delhi,Sports,T-Shirt,5,49394,30,Debit Card,1.3,2026-07-29,172879.0
+10942,1072,50.0,Female,Delhi,Sports,Cricket Bat,3,12579,8,UPI,3.6,2026-07-30,34718.04
+10943,1025,19.0,Male,Tamil Nadu,Groceries,Shoes,5,34278,31,Credit Card,3.4,2026-07-31,118259.1
+10944,1046,50.0,Male,Uttar Pradesh,Sports,Laptop,7,12765,32,Cash,4.6,2026-08-01,60761.4
+10945,1085,50.0,Male,Tamil Nadu,Electronics,Mobile,5,634,2,Debit Card,3.6,2026-08-02,3106.6
+10946,1055,58.0,Male,Gujarat,Sports,Mobile,3,26392,29,Cash,2.4,2026-08-03,56214.96
+10947,1093,30.0,Male,Tamil Nadu,Clothing,Chair,1,36232,11,UPI,4.9,2026-08-04,32246.48
+10948,1062,47.0,Male,Maharashtra,Sports,Cricket Bat,4,36210,28,UPI,4.2,2026-08-05,104284.8
+10949,1047,50.0,Female,Maharashtra,Groceries,Mobile,6,225690,2,UPI,3.5,2026-08-06,132705.72
+10950,1060,30.0,Male,Maharashtra,Clothing,Shoes,5,46333,25,Credit Card,2.2,2026-08-07,173748.75
+10951,1080,43.0,Female,Uttar Pradesh,Electronics,Laptop,5,37368,29,Credit Card,2.5,2026-08-08,132656.4
+10952,1025,39.0,Male,Uttar Pradesh,Electronics,Laptop,1,1272,8,Debit Card,3.7,2026-08-09,1170.24
+10953,1035,56.0,Male,Tamil Nadu,Furniture,Mobile,7,28014,25,Cash,1.3,2026-08-10,147073.5
+10954,1000,19.0,Female,Maharashtra,Clothing,T-Shirt,7,21001,1,UPI,2.0,2026-08-11,145536.93
+10955,1007,55.0,Male,Uttar Pradesh,Furniture,Cricket Bat,7,40875,2,UPI,3.9,2026-08-12,280402.5
+10956,1098,56.0,Female,Delhi,Clothing,Laptop,6,34509,3,UPI,2.9,2026-08-13,200842.38
+10957,1051,,Female,Tamil Nadu,Clothing,Mobile,2,49723,24,UPI,2.6,2026-08-14,75578.96
+10958,1078,63.0,Male,Gujarat,Groceries,Laptop,1,19424,12,Credit Card,1.6,2026-08-15,17093.12
+10959,1046,32.0,Female,Karnataka,Furniture,Mobile,6,8838,38,Cash,2.8,2026-08-16,32877.36
+10960,1055,51.0,Female,Tamil Nadu,Groceries,Cricket Bat,1,37594,34,Cash,4.1,2026-08-17,24812.04
+10961,1085,59.0,Male,Karnataka,Clothing,Mobile,5,44657,22,Debit Card,2.1,2026-08-18,174162.3
+10962,1013,61.0,Female,Maharashtra,Electronics,Chair,4,24154,8,Credit Card,1.0,2026-08-19,88886.72
+10963,1089,57.0,Male,Karnataka,Clothing,Mobile,1,29809,1,UPI,3.7,2026-08-20,29510.91
+10964,1027,28.0,Male,Maharashtra,Groceries,Mobile,2,43885,30,Cash,4.9,2026-08-21,61439.0
+10965,1086,20.0,Male,Delhi,Furniture,Shoes,3,20207,1,Cash,3.4,2026-08-22,60014.79
+10966,1077,23.0,Male,Karnataka,Furniture,Cricket Bat,6,463,31,Credit Card,1.5,2026-08-23,1916.82
+10967,1087,26.0,Female,Tamil Nadu,Groceries,Shoes,1,10458,17,Debit Card,2.3,2026-08-24,8680.14
+10968,1001,23.0,Male,Maharashtra,Furniture,Mobile,1,36177,12,Debit Card,4.5,2026-08-25,31835.76
+10969,1025,26.0,Male,Tamil Nadu,Sports,Cricket Bat,2,49797,4,UPI,1.9,2026-08-26,95610.24
+10970,1013,56.0,Female,Uttar Pradesh,Electronics,Chair,4,3340,9,Debit Card,3.4,2026-08-27,12157.6
+10971,1058,48.0,Male,Maharashtra,Electronics,Cricket Bat,1,6765,24,Cash,2.6,2026-08-28,5141.4
+10972,1055,49.0,Male,Karnataka,Electronics,Laptop,1,45789,33,Debit Card,1.8,2026-08-29,30678.63
+10973,1006,58.0,Female,Maharashtra,Furniture,Shoes,4,2036,36,UPI,4.3,2026-08-30,5212.16
+10974,1002,29.0,Female,Tamil Nadu,Furniture,Cricket Bat,2,46836,29,Cash,4.0,2026-08-31,66507.12
+10975,1022,25.0,Female,Delhi,Clothing,Chair,6,25638,6,Debit Card,3.6,2026-09-01,144598.32
+10976,1017,25.0,Female,Maharashtra,Clothing,Rice,6,44065,5,Debit Card,1.9,2026-09-02,251170.5
+10977,1037,45.0,Female,Karnataka,Electronics,Mobile,1,12098,2,Credit Card,1.4,2026-09-03,11856.04
+10978,1098,37.0,Female,Uttar Pradesh,Sports,Cricket Bat,4,982,12,UPI,3.3,2026-09-04,3456.64
+10979,1014,64.0,Female,Gujarat,Clothing,Mobile,1,20324,2,Debit Card,,2026-09-05,19917.52
+10980,1063,24.0,Male,Delhi,Clothing,T-Shirt,7,39791,25,Credit Card,1.8,2026-09-06,208902.75
+10981,1088,,Female,Uttar Pradesh,Furniture,Laptop,3,46576,23,Cash,1.2,2026-09-07,107590.56
+10982,1027,37.0,Female,Maharashtra,Sports,Shoes,6,30925,5,Credit Card,1.3,2026-09-08,176272.5
+10983,1073,33.0,Female,Tamil Nadu,Electronics,Laptop,7,5304,11,Credit Card,5.0,2026-09-09,33043.92
+10984,1038,21.0,Male,Tamil Nadu,Clothing,T-Shirt,5,28985,35,Debit Card,4.1,2026-09-10,94201.25
+10985,1056,23.0,Male,Karnataka,Sports,T-Shirt,3,40156,1,Debit Card,4.7,2026-09-11,119263.32
+10986,1016,39.0,Female,Tamil Nadu,Sports,Shoes,1,3303,10,Debit Card,1.8,2026-09-12,2972.7
+10987,1085,43.0,Female,Delhi,Electronics,Cricket Bat,2,2344,38,Credit Card,4.8,2026-09-13,2906.56
+10988,1089,20.0,Female,Tamil Nadu,Sports,T-Shirt,6,32886,33,Cash,1.6,2026-09-14,132201.72
+10989,1043,58.0,Male,Karnataka,Sports,Rice,5,49893,25,UPI,3.0,2026-09-15,187098.75
+10990,1024,59.0,Male,Gujarat,Sports,Mobile,3,3183,17,Credit Card,4.3,2026-09-16,7925.67
+10991,1016,31.0,Female,Maharashtra,Clothing,Mobile,6,21684,20,Debit Card,2.4,2026-09-17,104083.2
+10992,1012,28.0,Male,Maharashtra,Electronics,Chair,4,8621,35,UPI,2.7,2026-09-18,22414.6
+10993,1083,35.0,Female,Tamil Nadu,Sports,T-Shirt,2,33641,39,Cash,1.5,2026-09-19,41042.02
+10994,1024,29.0,Male,Uttar Pradesh,Sports,T-Shirt,3,29163,21,UPI,1.5,2026-09-20,69116.31
+10995,1067,40.0,Male,Maharashtra,Clothing,Rice,4,4832,29,Debit Card,3.5,2026-09-21,13722.88
+10996,1009,29.0,Female,Gujarat,Electronics,Laptop,7,27618,29,Credit Card,3.7,2026-09-22,137261.46
+10997,1066,30.0,Female,Tamil Nadu,Furniture,Laptop,1,39663,7,Credit Card,4.1,2026-09-23,36886.59
+10998,1017,42.0,Female,Karnataka,Clothing,Mobile,4,39852,33,Debit Card,3.2,2026-09-24,106803.36
+10999,1099,62.0,Female,Gujarat,Electronics,Mobile,3,29797,8,Credit Card,,2026-09-25,82239.72
+11000,1085,36.0,Male,Tamil Nadu,Sports,Cricket Bat,3,2667,19,Debit Card,1.1,2026-09-26,6480.81
+10842,1033,37.0,Female,Tamil Nadu,Clothing,Mobile,1,39879,35,UPI,4.2,2026-04-21,25921.35
+10957,1051,,Female,Tamil Nadu,Clothing,Mobile,2,49723,24,UPI,2.6,2026-08-14,75578.96
+10545,1090,38.0,Male,Karnataka,Sports,Rice,6,36647,27,UPI,1.5,2025-06-28,160513.86
+10174,1085,50.0,Male,Gujarat,Groceries,Chair,6,47094,12,Cash,3.9,2024-06-22,248656.32
+10760,1059,30.0,Female,Tamil Nadu,Clothing,Rice,3,16827,22,Credit Card,1.4,2026-01-29,39375.18
+10956,1098,56.0,Female,Delhi,Clothing,Laptop,6,34509,3,UPI,2.9,2026-08-13,200842.38
+10122,1032,,Male,Delhi,Clothing,Rice,5,29420,8,Cash,3.2,2024-05-01,135332.0
+10231,1000,48.0,Male,Gujarat,Electronics,Mobile,5,5133,21,Cash,4.5,2024-08-18,20275.35
+10012,1099,51.0,Female,Gujarat,Clothing,Cricket Bat,3,14387,21,Debit Card,3.5,2024-01-12,34097.19
+10121,1034,43.0,Male,Tamil Nadu,Electronics,Shoes,3,42430,39,Cash,4.2,2024-04-30,77646.9
+10660,1057,22.0,Male,Maharashtra,Groceries,Mobile,5,34729,1,Credit Card,1.7,2025-10-21,171908.55
+10420,1006,40.0,Male,Uttar Pradesh,Furniture,Mobile,3,47762,31,UPI,4.2,2025-02-23,98867.34
+10192,1096,44.0,Male,Delhi,Groceries,Shoes,5,40105,11,Cash,3.1,2024-07-10,178467.25
+10945,1085,50.0,Male,Tamil Nadu,Electronics,Mobile,5,634,2,Debit Card,3.6,2026-08-02,3106.6
+10393,1057,39.0,Male,Maharashtra,Groceries,Rice,1,14659,18,UPI,3.9,2025-01-27,12020.38
